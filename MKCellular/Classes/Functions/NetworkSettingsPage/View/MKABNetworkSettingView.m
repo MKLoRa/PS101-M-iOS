@@ -1,0 +1,201 @@
+//
+//  MKABNetworkSettingView.m
+//  MKCellular_Example
+//
+//  Created by aa on 2023/11/1.
+//  Copyright © 2023 lovexiaoxia. All rights reserved.
+//
+
+#import "MKABNetworkSettingView.h"
+
+#import "Masonry.h"
+
+#import "MKMacroDefines.h"
+#import "NSString+MKAdd.h"
+
+#import "MKTextField.h"
+#import "MKCustomUIAdopter.h"
+#import "MKPickerView.h"
+
+@implementation MKABNetworkSettingViewModel
+@end
+
+@interface MKABNetworkSettingView ()
+
+@property (nonatomic, strong)UIView *topLineView;
+
+@property (nonatomic, strong)UILabel *networkSettingLabel;
+
+@property (nonatomic, strong)UILabel *apnLabel;
+
+@property (nonatomic, strong)MKTextField *apnTextField;
+
+@property (nonatomic, strong)UILabel *priorityLabel;
+
+@property (nonatomic, strong)UIButton *priorityButton;
+
+@property (nonatomic, strong)NSArray *priorityList;
+
+@end
+
+@implementation MKABNetworkSettingView
+
+- (instancetype)initWithFrame:(CGRect)frame {
+    if (self = [super initWithFrame:frame]) {
+        [self addSubview:self.topLineView];
+        [self.topLineView addSubview:self.networkSettingLabel];
+        
+        [self addSubview:self.apnLabel];
+        [self addSubview:self.apnTextField];
+        
+        [self addSubview:self.priorityLabel];
+        [self addSubview:self.priorityButton];
+    }
+    return self;
+}
+
+- (void)layoutSubviews {
+    [super layoutSubviews];
+    [self.topLineView mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(0);
+        make.right.mas_equalTo(0);
+        make.top.mas_equalTo(0);
+        make.height.mas_equalTo(20.f);
+    }];
+    [self.networkSettingLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(15.f);
+        make.right.mas_equalTo(-15.f);
+        make.centerY.mas_equalTo(self.topLineView.mas_centerY);
+        make.height.mas_equalTo(MKFont(15.f).lineHeight);
+    }];
+    [self.apnTextField mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.right.mas_equalTo(-15.f);
+        make.left.mas_equalTo(self.apnLabel.mas_right).mas_offset(15.f);
+        make.top.mas_equalTo(self.topLineView.mas_bottom).mas_offset(10.f);
+        make.height.mas_equalTo(30.f);
+    }];
+    [self.apnLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(15.f);
+        make.width.mas_equalTo(120.f);
+        make.centerY.mas_equalTo(self.apnTextField.mas_centerY);
+        make.height.mas_equalTo(MKFont(15.f).lineHeight);
+    }];
+    [self.priorityButton mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.right.mas_equalTo(-15.f);
+        make.left.mas_equalTo(self.priorityLabel.mas_right).mas_offset(15.f);
+        make.top.mas_equalTo(self.apnTextField.mas_bottom).mas_offset(10.f);
+        make.height.mas_equalTo(30.f);
+    }];
+    [self.priorityLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(15.f);
+        make.width.mas_equalTo(120.f);
+        make.centerY.mas_equalTo(self.priorityButton.mas_centerY);
+        make.height.mas_equalTo(MKFont(15.f).lineHeight);
+    }];
+}
+
+#pragma mark - event method
+- (void)priorityButtonPressed {
+    NSInteger index = 0;
+    for (NSInteger i = 0; i < self.priorityList.count; i ++) {
+        if ([self.priorityButton.titleLabel.text isEqualToString:self.priorityList[i]]) {
+            index = i;
+            break;
+        }
+    }
+    
+    MKPickerView *pickView = [[MKPickerView alloc] init];
+    [pickView showPickViewWithDataList:self.priorityList selectedRow:index block:^(NSInteger currentRow) {
+        [self.priorityButton setTitle:self.priorityList[currentRow] forState:UIControlStateNormal];
+        if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_priorityChanged:)]) {
+            [self.delegate ab_networkSettingView_priorityChanged:currentRow];
+        }
+    }];
+}
+
+#pragma mark - setter
+- (void)setDataModel:(MKABNetworkSettingViewModel *)dataModel {
+    _dataModel = nil;
+    _dataModel = dataModel;
+    if (!_dataModel || ![_dataModel isKindOfClass:MKABNetworkSettingViewModel.class]) {
+        return;
+    }
+    self.apnTextField.text = SafeStr(_dataModel.apn);
+    [self.priorityButton setTitle:self.priorityList[_dataModel.priority] forState:UIControlStateNormal];
+}
+
+#pragma mark - getter
+- (UIView *)topLineView {
+    if (!_topLineView) {
+        _topLineView = [[UIView alloc] init];
+        _topLineView.backgroundColor = RGBCOLOR(242, 242, 242);
+    }
+    return _topLineView;
+}
+
+- (UILabel *)networkSettingLabel {
+    if (!_networkSettingLabel) {
+        _networkSettingLabel = [[UILabel alloc] init];
+        _networkSettingLabel.textAlignment = NSTextAlignmentLeft;
+        _networkSettingLabel.textColor = DEFAULT_TEXT_COLOR;
+        _networkSettingLabel.font = MKFont(15.f);
+        _networkSettingLabel.text = @"Network Setting";
+    }
+    return _networkSettingLabel;
+}
+
+- (UILabel *)apnLabel {
+    if (!_apnLabel) {
+        _apnLabel = [[UILabel alloc] init];
+        _apnLabel.textAlignment = NSTextAlignmentLeft;
+        _apnLabel.textColor = DEFAULT_TEXT_COLOR;
+        _apnLabel.font = MKFont(15.f);
+        _apnLabel.text = @"APN";
+    }
+    return _apnLabel;
+}
+
+- (MKTextField *)apnTextField {
+    if (!_apnTextField) {
+        _apnTextField = [MKCustomUIAdopter customNormalTextFieldWithText:@""
+                                                             placeHolder:@"0-100 Characters"
+                                                                textType:mk_normal];
+        @weakify(self);
+        _apnTextField.textChangedBlock = ^(NSString * _Nonnull text) {
+            @strongify(self);
+            if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_apnChanged:)]) {
+                [self.delegate ab_networkSettingView_apnChanged:text];
+            }
+        };
+    }
+    return _apnTextField;
+}
+
+- (UILabel *)priorityLabel {
+    if (!_priorityLabel) {
+        _priorityLabel = [[UILabel alloc] init];
+        _priorityLabel.textAlignment = NSTextAlignmentLeft;
+        _priorityLabel.textColor = DEFAULT_TEXT_COLOR;
+        _priorityLabel.font = MKFont(15.f);
+        _priorityLabel.text = @"Network Priority";
+    }
+    return _priorityLabel;
+}
+
+- (UIButton *)priorityButton {
+    if (!_priorityButton) {
+        _priorityButton = [MKCustomUIAdopter customButtonWithTitle:@"NB-IOT"
+                                                            target:self
+                                                            action:@selector(priorityButtonPressed)];
+    }
+    return _priorityButton;
+}
+
+- (NSArray *)priorityList {
+    if (!_priorityList) {
+        _priorityList = @[@"NB-IOT",@"eMTC",@"NB-IOT>>eMTC",@"eMTC>>NB-IOT"];
+    }
+    return _priorityList;
+}
+
+@end
