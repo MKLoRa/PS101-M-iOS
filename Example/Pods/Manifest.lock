@@ -122,7 +122,7 @@ PODS:
     - MKCustomUIModule
   - MKCellular/Functions (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -167,7 +167,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AboutPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -179,7 +179,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AboutPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -190,7 +190,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlarmFunctionPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -204,7 +204,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlarmFunctionPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -219,7 +219,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlarmFunctionPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -230,7 +230,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlarmFunctionPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -241,7 +241,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlertAlarmSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -254,7 +254,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlertAlarmSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -266,7 +266,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AlertAlarmSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -277,7 +277,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AuxiliaryPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -289,7 +289,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AuxiliaryPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -304,7 +304,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisDataReport (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -317,7 +317,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisDataReport/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -329,7 +329,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisDataReport/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -340,7 +340,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisSettingPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -353,7 +353,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisSettingPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -365,7 +365,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/AxisSettingPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -376,7 +376,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleFixPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -390,7 +390,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleFixPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -404,7 +404,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleFixPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -415,7 +415,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleFixPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -426,7 +426,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -440,7 +440,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -453,7 +453,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -464,7 +464,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/BleSettingsPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -475,7 +475,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DebuggerPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -488,7 +488,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DebuggerPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -500,7 +500,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DebuggerPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -511,7 +511,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceInfoPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -524,7 +524,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceInfoPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -539,7 +539,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceInfoPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -550,7 +550,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceModePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -562,7 +562,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceModePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -577,7 +577,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceSettingPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -590,7 +590,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceSettingPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -607,7 +607,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DeviceSettingPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -618,7 +618,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DownlinkPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -630,7 +630,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/DownlinkPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -641,7 +641,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -663,7 +663,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByAdvNamePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -676,7 +676,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByAdvNamePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -688,7 +688,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByAdvNamePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -699,7 +699,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBeaconPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -713,7 +713,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBeaconPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -726,7 +726,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBeaconPage/Header (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -737,7 +737,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBeaconPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -749,7 +749,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPButtonPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -762,7 +762,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -774,7 +774,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -785,7 +785,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPTagPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -798,7 +798,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPTagPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -810,7 +810,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByBXPTagPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -821,7 +821,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByMacPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -834,7 +834,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByMacPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -846,7 +846,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByMacPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -857,7 +857,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByOtherPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -870,7 +870,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByOtherPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -882,7 +882,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByOtherPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -893,7 +893,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByPirPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -906,7 +906,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByPirPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -918,7 +918,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByPirPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -929,7 +929,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByRawDataPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -942,7 +942,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByRawDataPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -962,7 +962,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByRawDataPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -973,7 +973,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByTLMPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -986,7 +986,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByTLMPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -998,7 +998,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByTLMPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1009,7 +1009,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByUIDPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1022,7 +1022,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByUIDPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1034,7 +1034,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByUIDPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1045,7 +1045,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByURLPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1058,7 +1058,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByURLPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1070,7 +1070,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/FilterPages/FilterByURLPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1081,7 +1081,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/GeneralPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1094,7 +1094,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/GeneralPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1110,7 +1110,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/GeneralPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1121,7 +1121,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/IndicatorSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1134,7 +1134,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/IndicatorSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1146,7 +1146,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/IndicatorSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1157,7 +1157,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/LCGpsFixPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1170,7 +1170,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/LCGpsFixPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1182,7 +1182,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/LCGpsFixPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1193,7 +1193,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ManDownPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1206,7 +1206,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ManDownPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1218,7 +1218,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ManDownPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1229,7 +1229,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/MotionModePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1242,7 +1242,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/MotionModePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1254,7 +1254,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/MotionModePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1265,7 +1265,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1278,7 +1278,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1291,7 +1291,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1302,7 +1302,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1316,7 +1316,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1328,7 +1328,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1339,7 +1339,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NetworkSettingsPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1350,7 +1350,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NtpSettingPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1363,7 +1363,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NtpSettingPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1375,7 +1375,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/NtpSettingPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1386,7 +1386,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/OnOffSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1399,7 +1399,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/OnOffSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1411,7 +1411,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/OnOffSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1422,7 +1422,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/PeriodicModePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1435,7 +1435,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/PeriodicModePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1447,7 +1447,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/PeriodicModePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1458,7 +1458,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/PositionPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1470,7 +1470,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/PositionPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1484,7 +1484,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ScanPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1498,7 +1498,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ScanPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1512,7 +1512,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ScanPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1523,7 +1523,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/ScanPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1535,7 +1535,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SelftestPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1549,7 +1549,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SelftestPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1562,7 +1562,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SelftestPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1573,7 +1573,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SelftestPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1584,7 +1584,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SosAlarmSettingsPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1597,7 +1597,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SosAlarmSettingsPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1609,7 +1609,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SosAlarmSettingsPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1620,7 +1620,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/StandbyModePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1633,7 +1633,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/StandbyModePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1645,7 +1645,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/StandbyModePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1656,7 +1656,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SynDataPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1669,7 +1669,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SynDataPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1681,7 +1681,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/SynDataPage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1692,7 +1692,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TabBarPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1704,7 +1704,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TabBarPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1719,7 +1719,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TimingModePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1733,7 +1733,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TimingModePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1746,7 +1746,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TimingModePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1757,7 +1757,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/TimingModePage/View (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1768,7 +1768,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/UpdatePage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1781,7 +1781,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/UpdatePage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1793,7 +1793,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/UpdatePage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1804,7 +1804,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/WifiFixPage (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1817,7 +1817,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/WifiFixPage/Controller (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -1829,7 +1829,7 @@ PODS:
     - MLInputDodger
   - MKCellular/Functions/WifiFixPage/Model (0.0.1):
     - HHTransition
-    - iOSDFULibrary
+    - iOSDFULibrary (= 4.13.0)
     - MKBaseModuleLibrary
     - MKCellular/ConnectModule
     - MKCellular/CTMediator
@@ -2250,7 +2250,7 @@ SPEC CHECKSUMS:
   MJRefresh: 2fe7fb43a5167ceda20bb7e63f130c04fd1814a5
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: 2b79bcae588c755588413fbb643b510253271b23
-  MKCellular: d8d636e4a2d811ab658eb3a46d6fc2994625c6a8
+  MKCellular: 3b772ca04175964cf3196d032e7475ebdbf2aadd
   MKCustomUIModule: 3c7038a6c5f5841c7894e6647ecff78482723947
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
