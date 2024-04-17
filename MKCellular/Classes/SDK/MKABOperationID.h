@@ -33,6 +33,7 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskReadMQTTStatusOperation,              //读取MQTT连接状态
     mk_ab_taskReadNtpUrlOperation,                  //读取NTP服务器
     mk_ab_taskReadNtpSyncIntervalOperation,         //读取NTP同步时间间隔
+    mk_ab_taskReadContinuityTransferFunctionStatusOperation,        //读取盲区续传开关状态
     
 #pragma mark - 蓝牙参数读取
     mk_ab_taskReadConnectationNeedPasswordOperation,    //读取连接是否需要密码
@@ -160,6 +161,7 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskConfigAutoPowerOnOperation,               //配置充电自动开机开关
     mk_ab_taskConfigNtpUrlOperation,                    //配置NTP服务器
     mk_ab_taskConfigNtpSyncIntervalOperation,           //配置NTP同步时间间隔
+    mk_ab_taskConfigContinuityTransferFunctionStatusOperation,  //配置盲区续传开关
     
 #pragma mark - 蓝牙参数配置
     mk_ab_taskConfigNeedPasswordOperation,              //配置是否需要连接密码
@@ -293,6 +295,7 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskReadSosAlarmReportIntervalOperation,          //读取SOS报警数据上报间隔
     mk_ab_taskReadSosAlarmNotifyStatusOperation,            //读取SOS报警事件通知
     mk_ab_taskReadAxisDataReportIntervalOperation,          //读取三轴数据上报间隔
+    mk_ab_taskReadAxisDataReportStatusOperation,            //读取三轴数据上报开关
     
     
 #pragma mark - 辅助功能配置
@@ -311,6 +314,7 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskConfigSosAlarmReportIntervalOperation,            //配置SOS报警定位数据上报间隔
     mk_ab_taskConfigSosAlarmNotifyEventOperation,               //配置SOS报警事件通知
     mk_ab_taskConfigAxisDataReportIntervalOperation,            //配置三轴数据上报间隔
+    mk_ab_taskConfigAxisDataReportStatusOperation,              //配置三轴数据上报开关
     
 #pragma mark - 存储数据协议
     mk_ab_taskReadNumberOfDaysStoredDataOperation,      //读取多少天本地存储的数据

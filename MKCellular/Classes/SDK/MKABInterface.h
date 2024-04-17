@@ -233,6 +233,17 @@ NS_ASSUME_NONNULL_BEGIN
     @"inFix":@(YES),
     @"fixSuccessful":@(NO),
     @"failToFix":@(YES),
+ 
+    @"alert":@(YES),
+    @"sos":@(YES),
+    @"noSIMCardDetected":@(YES),
+    @"joiningCellularNetwork":@(YES),
+    @"cellularNetworkConnected":@(YES),
+    @"mqttServerConnected":@(YES),
+    @"otaUpdating":@(YES),
+    @"otaSuccess":@(YES),
+ 
+    @"otaFailed":@(YES)
  }
  */
 /// @param sucBlock Success callback
@@ -295,6 +306,17 @@ NS_ASSUME_NONNULL_BEGIN
 /// @param failedBlock Failure callback
 + (void)ab_readNtpSyncIntervalWithSucBlock:(void (^)(id returnData))sucBlock
                                failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Continuity Transfer Function.When the device encounters network disconnection, whether continue to transfer the data that hadn't been uploaded before when it is connected to the network or powered up again.
+/*
+    @{
+    @"isOn":@(YES),
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readContinuityTransferFunctionStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                                failedBlock:(void (^)(NSError *error))failedBlock;
 
 #pragma mark ****************************************蓝牙相关参数************************************************
 
@@ -1661,6 +1683,17 @@ NS_ASSUME_NONNULL_BEGIN
 /// @param failedBlock Failure callback
 + (void)ab_readAxisDataReportIntervalWithSucBlock:(void (^)(id returnData))sucBlock
                                       failedBlock:(void (^)(NSError * error))failedBlock;
+
+/// 3-Axis Data Report Status.
+/*
+    @{
+    @"isOn":@(YES),
+ }
+*/
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readAxisDataReportStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError * error))failedBlock;
 
 
 @end

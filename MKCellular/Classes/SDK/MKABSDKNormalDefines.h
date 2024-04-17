@@ -232,6 +232,15 @@ typedef NS_ENUM(NSInteger, mk_ab_mqttServerQosMode) {
 @property (nonatomic, assign)BOOL inFix;
 @property (nonatomic, assign)BOOL fixSuccessful;
 @property (nonatomic, assign)BOOL failToFix;
+@property (nonatomic, assign)BOOL alert;
+@property (nonatomic, assign)BOOL sos;
+@property (nonatomic, assign)BOOL noSIMCardDetected;
+@property (nonatomic, assign)BOOL joiningCellularNetwork;
+@property (nonatomic, assign)BOOL cellularNetworkConnected;
+@property (nonatomic, assign)BOOL mqttServerConnected;
+@property (nonatomic, assign)BOOL otaUpdating;
+@property (nonatomic, assign)BOOL otaSuccess;
+@property (nonatomic, assign)BOOL otaFailed;
 
 @end
 

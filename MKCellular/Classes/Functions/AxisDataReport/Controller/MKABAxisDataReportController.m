@@ -17,17 +17,21 @@
 #import "UIView+MKAdd.h"
 
 #import "MKHudManager.h"
+#import "MKTextSwitchCell.h"
 #import "MKTextFieldCell.h"
 
 #import "MKABAxisDataReportModel.h"
 
 @interface MKABAxisDataReportController ()<UITableViewDelegate,
 UITableViewDataSource,
+mk_textSwitchCellDelegate,
 MKTextFieldCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
-@property (nonatomic, strong)NSMutableArray *dataList;
+@property (nonatomic, strong)NSMutableArray *section0List;
+
+@property (nonatomic, strong)NSMutableArray *section1List;
 
 @property (nonatomic, strong)MKABAxisDataReportModel *dataModel;
 
@@ -63,18 +67,46 @@ MKTextFieldCellDelegate>
 
 #pragma mark - UITableViewDataSource
 - (NSInteger)numberOfSectionsInTableView:(UITableView *)tableView {
-    return 1;
+    return 2;
 }
 
 - (NSInteger)tableView:(UITableView *)tableView numberOfRowsInSection:(NSInteger)section {
-    return self.dataList.count;
+    if (section == 0) {
+        return self.section0List.count;
+    }
+    if (section == 1) {
+        return self.section1List.count;
+    }
+    
+    return 0;
 }
 
 - (UITableViewCell *)tableView:(UITableView *)tableView cellForRowAtIndexPath:(NSIndexPath *)indexPath {
+    if (indexPath.section == 0) {
+        MKTextSwitchCell *cell = [MKTextSwitchCell initCellWithTableView:tableView];
+        cell.dataModel = self.section0List[indexPath.row];
+        cell.delegate = self;
+        return cell;
+    }
+    
     MKTextFieldCell *cell = [MKTextFieldCell initCellWithTableView:tableView];
-    cell.dataModel = self.dataList[indexPath.row];
+    cell.dataModel = self.section1List[indexPath.row];
     cell.delegate = self;
     return cell;
+}
+
+#pragma mark - mk_textSwitchCellDelegate
+/// 开关状态发生改变了
+/// @param isOn 当前开关状态
+/// @param index 当前cell所在的index
+- (void)mk_textSwitchCellStatusChanged:(BOOL)isOn index:(NSInteger)index {
+    if (index == 0) {
+        //Function Switch
+        self.dataModel.isOn = isOn;
+        MKTextSwitchCellModel *cellModel = self.section0List[0];
+        cellModel.isOn = isOn;
+        return;
+    }
 }
 
 #pragma mark - MKTextFieldCellDelegate
@@ -85,7 +117,7 @@ MKTextFieldCellDelegate>
     if (index == 0) {
         //3-Axis Data Report Interval
         self.dataModel.interval = value;
-        MKTextFieldCellModel *cellModel = self.dataList[0];
+        MKTextFieldCellModel *cellModel = self.section1List[0];
         cellModel.textFieldValue = value;
         return;
     }
@@ -122,17 +154,30 @@ MKTextFieldCellDelegate>
 
 #pragma mark - loadSectionDatas
 - (void)loadSectionDatas {
+    [self loadSection0Datas];
+    [self loadSection1Datas];
+    
+    [self.tableView reloadData];
+}
+
+- (void)loadSection0Datas {
+    MKTextSwitchCellModel *cellModel = [[MKTextSwitchCellModel alloc] init];
+    cellModel.index = 0;
+    cellModel.msg = @"Function Switch";
+    cellModel.isOn = self.dataModel.isOn;
+    [self.section0List addObject:cellModel];
+}
+
+- (void)loadSection1Datas {
     MKTextFieldCellModel *cellModel = [[MKTextFieldCellModel alloc] init];
     cellModel.index = 0;
     cellModel.msg = @"3-Axis Data Report Interval";
-    cellModel.textPlaceholder = @"0~65535";
+    cellModel.textPlaceholder = @"2~65535";
     cellModel.textFieldType = mk_realNumberOnly;
     cellModel.textFieldValue = self.dataModel.interval;
     cellModel.maxLength = 5;
     cellModel.unit = @"s";
-    [self.dataList addObject:cellModel];
-    
-    [self.tableView reloadData];
+    [self.section1List addObject:cellModel];
 }
 
 #pragma mark - UI
@@ -158,11 +203,18 @@ MKTextFieldCellDelegate>
     return _tableView;
 }
 
-- (NSMutableArray *)dataList {
-    if (!_dataList) {
-        _dataList = [NSMutableArray array];
+- (NSMutableArray *)section0List {
+    if (!_section0List) {
+        _section0List = [NSMutableArray array];
     }
-    return _dataList;
+    return _section0List;
+}
+
+- (NSMutableArray *)section1List {
+    if (!_section1List) {
+        _section1List = [NSMutableArray array];
+    }
+    return _section1List;
 }
 
 - (MKABAxisDataReportModel *)dataModel {

@@ -207,7 +207,7 @@ MKButtonMsgCellDelegate>
     }
     cellModel.value1 = ([self.dataModel.acceData integerValue] == 1 ? @"1" : @"");
     cellModel.value2 = ([self.dataModel.flash integerValue] == 1 ? @"2" : @"");
-    cellModel.value3 = ([self.dataModel.acceData integerValue] == 1 ? @"3" : @"");
+    cellModel.value3 = ([self.dataModel.l76c integerValue] == 1 ? @"3" : @"");
     cellModel.value4 = ([self.dataModel.wifi integerValue] == 1 ? @"4" : @"");
     cellModel.value5 = ([self.dataModel.nb integerValue] == 1 ? @"5" : @"");
     

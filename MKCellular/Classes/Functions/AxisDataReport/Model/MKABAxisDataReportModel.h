@@ -12,6 +12,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MKABAxisDataReportModel : NSObject
 
+@property (nonatomic, assign)BOOL isOn;
+
 @property (nonatomic, copy)NSString *interval;
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;

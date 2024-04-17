@@ -9,6 +9,7 @@
 #import "MKABIndicatorSettingsModel.h"
 
 #import "MKMacroDefines.h"
+#import "NSObject+MKModel.h"
 
 #import "MKABInterface.h"
 #import "MKABInterface+MKABConfig.h"
@@ -22,6 +23,17 @@
 @end
 
 @implementation MKABIndicatorSettingsModel
+
+- (instancetype)init {
+    if (self = [super init]) {
+        self.alert = YES;
+        self.sos = YES;
+        self.otaUpdating = YES;
+        self.otaSuccess = YES;
+        self.otaFailed = YES;
+    }
+    return self;
+}
 
 - (void)readWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
@@ -55,14 +67,15 @@
     __block BOOL success = NO;
     [MKABInterface ab_readIndicatorSettingsWithSucBlock:^(id  _Nonnull returnData) {
         success = YES;
-        self.deviceState = [returnData[@"result"][@"indicatorSettings"][@"deviceState"] boolValue];
-        self.lowPower = [returnData[@"result"][@"indicatorSettings"][@"lowPower"] boolValue];
-        self.charging = [returnData[@"result"][@"indicatorSettings"][@"charging"] boolValue];
-        self.fullCharge = [returnData[@"result"][@"indicatorSettings"][@"fullCharge"] boolValue];
-        self.bluetoothConnection = [returnData[@"result"][@"indicatorSettings"][@"bluetoothConnection"] boolValue];
-        self.inFix = [returnData[@"result"][@"indicatorSettings"][@"inFix"] boolValue];
-        self.fixSuccessful = [returnData[@"result"][@"indicatorSettings"][@"fixSuccessful"] boolValue];
-        self.failToFix = [returnData[@"result"][@"indicatorSettings"][@"failToFix"] boolValue];
+        [self mk_modelSetWithJSON:returnData[@"result"][@"indicatorSettings"]];
+//        self.deviceState = [returnData[@"result"][@"indicatorSettings"][@"deviceState"] boolValue];
+//        self.lowPower = [returnData[@"result"][@"indicatorSettings"][@"lowPower"] boolValue];
+//        self.charging = [returnData[@"result"][@"indicatorSettings"][@"charging"] boolValue];
+//        self.fullCharge = [returnData[@"result"][@"indicatorSettings"][@"fullCharge"] boolValue];
+//        self.bluetoothConnection = [returnData[@"result"][@"indicatorSettings"][@"bluetoothConnection"] boolValue];
+//        self.inFix = [returnData[@"result"][@"indicatorSettings"][@"inFix"] boolValue];
+//        self.fixSuccessful = [returnData[@"result"][@"indicatorSettings"][@"fixSuccessful"] boolValue];
+//        self.failToFix = [returnData[@"result"][@"indicatorSettings"][@"failToFix"] boolValue];
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {
         dispatch_semaphore_signal(self.semaphore);

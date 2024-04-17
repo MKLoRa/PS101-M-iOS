@@ -242,6 +242,14 @@
                  failedBlock:failedBlock];
 }
 
++ (void)ab_readContinuityTransferFunctionStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                                failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadContinuityTransferFunctionStatusOperation
+                     cmdFlag:@"2d"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
 #pragma mark ****************************************蓝牙相关参数************************************************
 
 + (void)ab_readConnectationNeedPasswordWithSucBlock:(void (^)(id returnData))sucBlock
@@ -1179,6 +1187,14 @@
                                       failedBlock:(void (^)(NSError * error))failedBlock {
     [self readDataWithTaskID:mk_ab_taskReadAxisDataReportIntervalOperation
                      cmdFlag:@"be"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ab_readAxisDataReportStatusWithSucBlock:(void (^)(id returnData))sucBlock
+                                    failedBlock:(void (^)(NSError * error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadAxisDataReportStatusOperation
+                     cmdFlag:@"bf"
                     sucBlock:sucBlock
                  failedBlock:failedBlock];
 }

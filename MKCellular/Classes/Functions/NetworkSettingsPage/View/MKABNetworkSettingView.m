@@ -160,6 +160,7 @@
         _apnTextField = [MKCustomUIAdopter customNormalTextFieldWithText:@""
                                                              placeHolder:@"0-100 Characters"
                                                                 textType:mk_normal];
+        _apnTextField.maxLength = 100;
         @weakify(self);
         _apnTextField.textChangedBlock = ^(NSString * _Nonnull text) {
             @strongify(self);

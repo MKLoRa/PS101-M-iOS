@@ -28,7 +28,7 @@
         return @"Host error";
     }
     if (!ValidStr(self.port) || [self.port integerValue] < 1 || [self.port integerValue] > 65535) {
-        return @"Port error";
+        return @"Port range is 1-65535";
     }
     if (!ValidStr(self.clientID) || self.clientID.length > 64 || ![self.clientID isAsciiString]) {
         return @"ClientID error";

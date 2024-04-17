@@ -170,6 +170,14 @@ NS_ASSUME_NONNULL_BEGIN
                         sucBlock:(void (^)(void))sucBlock
                      failedBlock:(void (^)(NSError *error))failedBlock;
 
+/// Continuity Transfer Function.When the device encounters network disconnection, whether continue to transfer the data that hadn't been uploaded before when it is connected to the network or powered up again.
+/// @param isOn isOn
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_configContinuityTransferFunctionStatus:(BOOL)isOn
+                                         sucBlock:(void (^)(void))sucBlock
+                                      failedBlock:(void (^)(NSError *error))failedBlock;
+
 #pragma mark ****************************************蓝牙相关参数************************************************
 
 /// Do you need a password when configuring the device connection.
@@ -1099,12 +1107,20 @@ NS_ASSUME_NONNULL_BEGIN
                                   failedBlock:(void (^)(NSError *error))failedBlock;
 
 /// 3-Axis Data Report Interval.
-/// @param interval 0s~65535s..
+/// @param interval 2s~65535s..
 /// @param sucBlock Success callback
 /// @param failedBlock Failure callback
 + (void)ab_configAxisDataReportInterval:(NSInteger)interval
                                sucBlock:(void (^)(void))sucBlock
                             failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// 3-Axis Data Report Status.
+/// @param isOn isOn
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_configAxisDataReportStatus:(BOOL)isOn 
+                             sucBlock:(void (^)(void))sucBlock
+                          failedBlock:(void (^)(NSError *error))failedBlock;
 
 #pragma mark ****************************************存储协议************************************************
 /// Read the data stored by the device every day.

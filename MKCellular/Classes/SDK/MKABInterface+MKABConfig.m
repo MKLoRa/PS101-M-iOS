@@ -275,6 +275,16 @@ static NSInteger const maxDataLen = 150;
                    failedBlock:failedBlock];
 }
 
++ (void)ab_configContinuityTransferFunctionStatus:(BOOL)isOn
+                                         sucBlock:(void (^)(void))sucBlock
+                                      failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *commandString = (isOn ? @"ed012d0101" : @"ed012d0100");
+    [self configDataWithTaskID:mk_ab_taskConfigContinuityTransferFunctionStatusOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
 #pragma mark ****************************************蓝牙相关参数************************************************
 
 + (void)ab_configNeedPassword:(BOOL)need
@@ -2042,13 +2052,23 @@ static NSInteger const maxDataLen = 150;
 + (void)ab_configAxisDataReportInterval:(NSInteger)interval
                                sucBlock:(void (^)(void))sucBlock
                             failedBlock:(void (^)(NSError *error))failedBlock {
-    if (interval < 0 || interval > 65535) {
+    if (interval < 2 || interval > 65535) {
         [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
         return;
     }
     NSString *valueString = [MKBLEBaseSDKAdopter fetchHexValue:interval byteLen:2];
     NSString *commandString = [@"ed01be02" stringByAppendingString:valueString];
     [self configDataWithTaskID:mk_ab_taskConfigAxisDataReportIntervalOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ab_configAxisDataReportStatus:(BOOL)isOn
+                             sucBlock:(void (^)(void))sucBlock
+                          failedBlock:(void (^)(NSError *error))failedBlock {
+    NSString *commandString = (isOn ? @"ed01bf0101" : @"ed01bf0100");
+    [self configDataWithTaskID:mk_ab_taskConfigAxisDataReportStatusOperation
                           data:commandString
                       sucBlock:sucBlock
                    failedBlock:failedBlock];

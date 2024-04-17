@@ -25,6 +25,10 @@
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
+        if (![self readAxisDataReportStatus]) {
+            [self operationFailedBlockWithMsg:@"Read Status Error" block:failedBlock];
+            return;
+        }
         if (![self readAxisDataReportInterval]) {
             [self operationFailedBlockWithMsg:@"Read Timeout Error" block:failedBlock];
             return;
@@ -44,6 +48,10 @@
             [self operationFailedBlockWithMsg:@"Opps！Save failed. Please check the input characters and try again." block:failedBlock];
             return;
         }
+        if (![self configAxisDataReportStatus]) {
+            [self operationFailedBlockWithMsg:@"Config Status Error" block:failedBlock];
+            return;
+        }
         if (![self configAxisDataReportInterval]) {
             [self operationFailedBlockWithMsg:@"Config Timeout Error" block:failedBlock];
             return;
@@ -58,6 +66,31 @@
 }
 
 #pragma mark - interface
+- (BOOL)readAxisDataReportStatus {
+    __block BOOL success = NO;
+    [MKABInterface ab_readAxisDataReportStatusWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.isOn = [returnData[@"result"][@"isOn"] boolValue];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)configAxisDataReportStatus {
+    __block BOOL success = NO;
+    [MKABInterface ab_configAxisDataReportStatus:self.isOn sucBlock:^{
+        success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
 - (BOOL)readAxisDataReportInterval {
     __block BOOL success = NO;
     [MKABInterface ab_readAxisDataReportIntervalWithSucBlock:^(id  _Nonnull returnData) {
@@ -94,7 +127,7 @@
 }
 
 - (BOOL)validParams {
-    if (!ValidStr(self.interval) || [self.interval integerValue] < 0 || [self.interval integerValue] > 65535) {
+    if (!ValidStr(self.interval) || [self.interval integerValue] < 2 || [self.interval integerValue] > 65535) {
         return NO;
     }
     

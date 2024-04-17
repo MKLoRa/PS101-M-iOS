@@ -443,6 +443,19 @@
     BOOL fixSuccessful = [[lowBinary substringWithRange:NSMakeRange(1, 1)] isEqualToString:@"1"];
     BOOL failToFix = [[lowBinary substringWithRange:NSMakeRange(0, 1)] isEqualToString:@"1"];
     
+    NSString *centerBinary = [MKBLEBaseSDKAdopter binaryByhex:[content substringWithRange:NSMakeRange(2, 2)]];
+    BOOL alert = [[centerBinary substringWithRange:NSMakeRange(7, 1)] isEqualToString:@"1"];
+    BOOL sos = [[centerBinary substringWithRange:NSMakeRange(6, 1)] isEqualToString:@"1"];
+    BOOL noSIMCardDetected = [[centerBinary substringWithRange:NSMakeRange(5, 1)] isEqualToString:@"1"];
+    BOOL joiningCellularNetwork = [[centerBinary substringWithRange:NSMakeRange(4, 1)] isEqualToString:@"1"];
+    BOOL cellularNetworkConnected = [[centerBinary substringWithRange:NSMakeRange(3, 1)] isEqualToString:@"1"];
+    BOOL mqttServerConnected = [[centerBinary substringWithRange:NSMakeRange(2, 1)] isEqualToString:@"1"];
+    BOOL otaUpdating = [[centerBinary substringWithRange:NSMakeRange(1, 1)] isEqualToString:@"1"];
+    BOOL otaSuccess = [[centerBinary substringWithRange:NSMakeRange(0, 1)] isEqualToString:@"1"];
+    
+    NSString *highBinary = [MKBLEBaseSDKAdopter binaryByhex:[content substringWithRange:NSMakeRange(0, 2)]];
+    BOOL otaFailed = [[highBinary substringWithRange:NSMakeRange(7, 1)] isEqualToString:@"1"];
+    
     return @{
         @"deviceState":@(deviceState),
         @"lowPower":@(LowPower),
@@ -452,6 +465,17 @@
         @"inFix":@(inFix),
         @"fixSuccessful":@(fixSuccessful),
         @"failToFix":@(failToFix),
+        
+        @"alert":@(alert),
+        @"sos":@(sos),
+        @"noSIMCardDetected":@(noSIMCardDetected),
+        @"joiningCellularNetwork":@(joiningCellularNetwork),
+        @"cellularNetworkConnected":@(cellularNetworkConnected),
+        @"mqttServerConnected":@(mqttServerConnected),
+        @"otaUpdating":@(otaUpdating),
+        @"otaSuccess":@(otaSuccess),
+        
+        @"otaFailed":@(otaFailed)
     };
 }
 
@@ -470,10 +494,23 @@
     
     NSString *lowString = [NSString stringWithFormat:@"%@%@%@%@%@%@%@%@",failToFix,fixSuccessful,inFix,bluetoothConnection,fullCharge,charging,lowPower,deviceState];
     NSString *lowHex = [MKBLEBaseSDKAdopter getHexByBinary:lowString];
-    NSString *highHex = @"01ff";
     
+    NSString *alert = (protocol.alert ? @"1" : @"0");
+    NSString *sos = (protocol.sos ? @"1" : @"0");
+    NSString *noSIMCardDetected = (protocol.noSIMCardDetected ? @"1" : @"0");
+    NSString *joiningCellularNetwork = (protocol.joiningCellularNetwork ? @"1" : @"0");
+    NSString *cellularNetworkConnected = (protocol.cellularNetworkConnected ? @"1" : @"0");
+    NSString *mqttServerConnected = (protocol.mqttServerConnected ? @"1" : @"0");
+    NSString *otaUpdating = (protocol.otaUpdating ? @"1" : @"0");
+    NSString *otaSuccess = (protocol.otaSuccess ? @"1" : @"0");
+    NSString *centerString = [NSString stringWithFormat:@"%@%@%@%@%@%@%@%@",otaSuccess,otaUpdating,mqttServerConnected,cellularNetworkConnected,joiningCellularNetwork,noSIMCardDetected,sos,alert];
+    NSString *centerHex = [MKBLEBaseSDKAdopter getHexByBinary:centerString];
     
-    return [highHex stringByAppendingString:lowHex];
+    NSString *otaFailed = (protocol.otaFailed ? @"1" : @"0");
+    NSString *hightString = [@"0000000" stringByAppendingString:otaFailed];
+    NSString *highHex = [MKBLEBaseSDKAdopter getHexByBinary:hightString];
+    
+    return [NSString stringWithFormat:@"%@%@%@",highHex,centerHex,lowHex];
 }
 
 + (NSString *)fetchLRPositioningSystemString:(mk_ab_positioningSystem)system {

@@ -20,6 +20,7 @@
 #import "MKHudManager.h"
 #import "MKTextFieldCell.h"
 #import "MKNormalTextCell.h"
+#import "MKTextSwitchCell.h"
 #import "MKTableSectionLineHeader.h"
 
 #import "MKABGeneralPageModel.h"
@@ -30,7 +31,9 @@
 #import "MKABBleSettingsController.h"
 
 @interface MKABGeneralController ()<UITableViewDelegate,
-UITableViewDataSource>
+UITableViewDataSource,
+MKTextFieldCellDelegate,
+mk_textSwitchCellDelegate>
 
 @property (nonatomic, strong)MKBaseTableView *tableView;
 
@@ -43,6 +46,8 @@ UITableViewDataSource>
 @property (nonatomic, strong)NSMutableArray *section3List;
 
 @property (nonatomic, strong)NSMutableArray *section4List;
+
+@property (nonatomic, strong)NSMutableArray *section5List;
 
 @property (nonatomic, strong)NSMutableArray *headerList;
 
@@ -81,6 +86,10 @@ UITableViewDataSource>
 
 #pragma mark - UITableViewDelegate
 - (CGFloat)tableView:(UITableView *)tableView heightForRowAtIndexPath:(NSIndexPath *)indexPath {
+    if (indexPath.section == 5) {
+        MKTextSwitchCellModel *cellModel = self.section5List[indexPath.row];
+        return [cellModel cellHeightWithContentWidth:kViewWidth];
+    }
     return 44.f;
 }
 
@@ -143,6 +152,10 @@ UITableViewDataSource>
     if (section == 4) {
         return self.section4List.count;
     }
+    if (section == 5) {
+        return self.section5List.count;
+    }
+    
     return 0;
 }
 
@@ -167,8 +180,14 @@ UITableViewDataSource>
         cell.dataModel = self.section3List[indexPath.row];
         return cell;
     }
-    MKTextFieldCell *cell = [MKTextFieldCell initCellWithTableView:tableView];
-    cell.dataModel = self.section4List[indexPath.row];
+    if (indexPath.section == 4) {
+        MKTextFieldCell *cell = [MKTextFieldCell initCellWithTableView:tableView];
+        cell.dataModel = self.section4List[indexPath.row];
+        cell.delegate = self;
+        return cell;
+    }
+    MKTextSwitchCell *cell = [MKTextSwitchCell initCellWithTableView:tableView];
+    cell.dataModel = self.section5List[indexPath.row];
     cell.delegate = self;
     return cell;
 }
@@ -183,6 +202,19 @@ UITableViewDataSource>
         self.dataModel.interval = value;
         MKTextFieldCellModel *cellModel = self.section4List[0];
         cellModel.textFieldValue = value;
+        return;
+    }
+}
+
+#pragma mark - mk_textSwitchCellDelegate
+/// 开关状态发生改变了
+/// @param isOn 当前开关状态
+/// @param index 当前cell所在的index
+- (void)mk_textSwitchCellStatusChanged:(BOOL)isOn index:(NSInteger)index {
+    if (index == 0) {
+        self.dataModel.transfer = isOn;
+        MKTextSwitchCellModel *cellModel = self.section5List[0];
+        cellModel.isOn = isOn;
         return;
     }
 }
@@ -217,9 +249,14 @@ UITableViewDataSource>
 }
 
 - (void)updateCellValues {
-    MKTextFieldCellModel *cellModel = self.section4List[0];
-    cellModel.textFieldValue = self.dataModel.interval;
-    [self.tableView mk_reloadSection:4 withRowAnimation:UITableViewRowAnimationNone];
+    MKTextFieldCellModel *cellModel1 = self.section4List[0];
+    cellModel1.textFieldValue = self.dataModel.interval;
+    
+    MKTextSwitchCellModel *cellModel2 = self.section5List[0];
+    cellModel2.isOn = self.dataModel.transfer;
+    
+    
+    [self.tableView reloadData];
 }
 
 #pragma mark - loadSectionDatas
@@ -229,8 +266,9 @@ UITableViewDataSource>
     [self loadSection2Datas];
     [self loadSection3Datas];
     [self loadSection4Datas];
+    [self loadSection5Datas];
     
-    for (NSInteger i = 0; i < 5; i ++) {
+    for (NSInteger i = 0; i < 6; i ++) {
         MKTableSectionLineHeaderModel *headerModel = [[MKTableSectionLineHeaderModel alloc] init];
         [self.headerList addObject:headerModel];
     }
@@ -275,6 +313,15 @@ UITableViewDataSource>
     cellModel.maxLength = 5;
     cellModel.unit = @"Mins";
     [self.section4List addObject:cellModel];
+}
+
+- (void)loadSection5Datas {
+    MKTextSwitchCellModel *cellModel = [[MKTextSwitchCellModel alloc] init];
+    cellModel.index = 0;
+    cellModel.msg = @"Continuity Transfer Function";
+    cellModel.isOn = self.dataModel.transfer;
+    cellModel.noteMsg = @"*When the device encounters network disconnection, whether continue to transfer the data that hadn't been uploaded before when it is connected to the network or powered up again";
+    [self.section5List addObject:cellModel];
 }
 
 #pragma mark - UI
@@ -333,6 +380,13 @@ UITableViewDataSource>
         _section4List = [NSMutableArray array];
     }
     return _section4List;
+}
+
+- (NSMutableArray *)section5List {
+    if (!_section5List) {
+        _section5List = [NSMutableArray array];
+    }
+    return _section5List;
 }
 
 - (NSMutableArray *)headerList {

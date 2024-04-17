@@ -25,6 +25,9 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
 + (NSDictionary *)parseReadDataWithCharacteristic:(CBCharacteristic *)characteristic {
     NSData *readData = characteristic.value;
     NSLog(@"+++++%@-----%@",characteristic.UUID.UUIDString,readData);
+    if (readData.length == 0) {
+        return @{};
+    }
     if ([characteristic.UUID isEqual:[CBUUID UUIDWithString:@"2A24"]]) {
         //产品型号
         NSString *tempString = [[NSString alloc] initWithData:readData encoding:NSUTF8StringEncoding];
@@ -326,6 +329,13 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
             @"interval":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
         };
         operationID = mk_ab_taskReadNtpSyncIntervalOperation;
+    }else if ([cmd isEqualToString:@"2d"]) {
+        //读取盲区续传开关状态
+        BOOL isOn = ([content isEqualToString:@"01"]);
+        resultDic = @{
+            @"isOn":@(isOn)
+        };
+        operationID = mk_ab_taskReadContinuityTransferFunctionStatusOperation;
     }else if ([cmd isEqualToString:@"30"]) {
         //读取密码开关
         BOOL need = ([content isEqualToString:@"01"]);
@@ -1096,6 +1106,11 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
             @"interval":interval,
         };
         operationID = mk_ab_taskReadAxisDataReportIntervalOperation;
+    }else if ([cmd isEqualToString:@"bf"]) {
+        //读取三轴数据上报开关
+        BOOL isOn = ([content isEqualToString:@"01"]);
+        resultDic = @{@"isOn":@(isOn)};
+        operationID = mk_ab_taskReadAxisDataReportStatusOperation;
     }
     
     return [self dataParserGetDataSuccess:resultDic operationID:operationID];
@@ -1167,6 +1182,9 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
     }else if ([cmd isEqualToString:@"2c"]) {
         //配置NTP同步时间间隔
         operationID = mk_ab_taskConfigNtpSyncIntervalOperation;
+    }else if ([cmd isEqualToString:@"2d"]) {
+        //配置盲区续传开关
+        operationID = mk_ab_taskConfigContinuityTransferFunctionStatusOperation;
     }else if ([cmd isEqualToString:@"30"]) {
         //配置是否需要连接密码
         operationID = mk_ab_taskConfigNeedPasswordOperation;
@@ -1482,6 +1500,9 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
     }else if ([cmd isEqualToString:@"be"]) {
         //配置三轴数据上报间隔
         operationID = mk_ab_taskConfigAxisDataReportIntervalOperation;
+    }else if ([cmd isEqualToString:@"bf"]) {
+        //配置三轴数据上报开关
+        operationID = mk_ab_taskConfigAxisDataReportStatusOperation;
     }else if ([cmd isEqualToString:@"c0"]) {
         //读取多少天本地存储的数据
         operationID = mk_ab_taskReadNumberOfDaysStoredDataOperation;
