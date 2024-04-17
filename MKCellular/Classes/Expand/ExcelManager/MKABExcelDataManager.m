@@ -31,7 +31,7 @@ static NSString *const defaultKeyValueString = @"value:";
 //        return;
 //    }
     //设置excel文件名和路径
-    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0];
+    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject];
     NSString *path = [documentPath stringByAppendingPathComponent:@"Settings for APP.xlsx"];
     //创建新xlsx文件
     lxw_workbook *workbook = workbook_new([path UTF8String]);
@@ -196,7 +196,7 @@ static NSString *const defaultKeyValueString = @"value:";
         [self operationFailedBlockWithMsg:@"File Name Cannot be empty" block:failedBlock];
         return;
     }
-    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0];
+    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject];
     NSString *path = [documentPath stringByAppendingPathComponent:excelName];
     NSURL *excelUrl = [[NSURL alloc] initFileURLWithPath:path];
     if (!excelUrl) {
@@ -314,7 +314,7 @@ static NSString *const defaultKeyValueString = @"value:";
 //        return;
 //    }
     //设置excel文件名和路径
-    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0];
+    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject];
     NSString *path = [documentPath stringByAppendingPathComponent:@"Settings for device.xlsx"];
     //创建新xlsx文件
     lxw_workbook *workbook = workbook_new([path UTF8String]);
@@ -517,7 +517,7 @@ static NSString *const defaultKeyValueString = @"value:";
         [self operationFailedBlockWithMsg:@"File Name Cannot be empty" block:failedBlock];
         return;
     }
-    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0];
+    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject];
     NSString *path = [documentPath stringByAppendingPathComponent:excelName];
     NSURL *excelUrl = [[NSURL alloc] initFileURLWithPath:path];
     if (!excelUrl) {

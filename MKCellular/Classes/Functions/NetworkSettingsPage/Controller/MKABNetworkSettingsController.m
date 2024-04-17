@@ -473,7 +473,7 @@ MKABImportServerControllerDelegate>
                                 completionHandler:nil];
         return;
     }
-    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) objectAtIndex:0];
+    NSString *documentPath = [NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES) lastObject];
     NSString *path = [documentPath stringByAppendingPathComponent:@"Settings for device.xlsx"];
     if (![[NSFileManager defaultManager] fileExistsAtPath:path]) {
         [self.view showCentralToast:@"File not exist"];
