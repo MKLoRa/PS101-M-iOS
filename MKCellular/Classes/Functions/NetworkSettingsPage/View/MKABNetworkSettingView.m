@@ -30,6 +30,14 @@
 
 @property (nonatomic, strong)MKTextField *apnTextField;
 
+@property (nonatomic, strong)UILabel *userNameLabel;
+
+@property (nonatomic, strong)MKTextField *userNameTextField;
+
+@property (nonatomic, strong)UILabel *psdLabel;
+
+@property (nonatomic, strong)MKTextField *psdTextField;
+
 @property (nonatomic, strong)UILabel *priorityLabel;
 
 @property (nonatomic, strong)UIButton *priorityButton;
@@ -47,6 +55,12 @@
         
         [self addSubview:self.apnLabel];
         [self addSubview:self.apnTextField];
+        
+        [self addSubview:self.userNameLabel];
+        [self addSubview:self.userNameTextField];
+        
+        [self addSubview:self.psdLabel];
+        [self addSubview:self.psdTextField];
         
         [self addSubview:self.priorityLabel];
         [self addSubview:self.priorityButton];
@@ -80,10 +94,34 @@
         make.centerY.mas_equalTo(self.apnTextField.mas_centerY);
         make.height.mas_equalTo(MKFont(15.f).lineHeight);
     }];
+    [self.userNameTextField mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.right.mas_equalTo(-15.f);
+        make.left.mas_equalTo(self.userNameLabel.mas_right).mas_offset(15.f);
+        make.top.mas_equalTo(self.apnTextField.mas_bottom).mas_offset(10.f);
+        make.height.mas_equalTo(30.f);
+    }];
+    [self.userNameLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(15.f);
+        make.width.mas_equalTo(120.f);
+        make.centerY.mas_equalTo(self.userNameTextField.mas_centerY);
+        make.height.mas_equalTo(MKFont(15.f).lineHeight);
+    }];
+    [self.psdTextField mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.right.mas_equalTo(-15.f);
+        make.left.mas_equalTo(self.psdLabel.mas_right).mas_offset(15.f);
+        make.top.mas_equalTo(self.userNameTextField.mas_bottom).mas_offset(10.f);
+        make.height.mas_equalTo(30.f);
+    }];
+    [self.psdLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(15.f);
+        make.width.mas_equalTo(120.f);
+        make.centerY.mas_equalTo(self.psdTextField.mas_centerY);
+        make.height.mas_equalTo(MKFont(15.f).lineHeight);
+    }];
     [self.priorityButton mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.right.mas_equalTo(-15.f);
         make.left.mas_equalTo(self.priorityLabel.mas_right).mas_offset(15.f);
-        make.top.mas_equalTo(self.apnTextField.mas_bottom).mas_offset(10.f);
+        make.top.mas_equalTo(self.psdTextField.mas_bottom).mas_offset(10.f);
         make.height.mas_equalTo(30.f);
     }];
     [self.priorityLabel mas_remakeConstraints:^(MASConstraintMaker *make) {
@@ -121,6 +159,8 @@
         return;
     }
     self.apnTextField.text = SafeStr(_dataModel.apn);
+    self.userNameTextField.text = SafeStr(_dataModel.userName);
+    self.psdTextField.text = SafeStr(_dataModel.password);
     [self.priorityButton setTitle:self.priorityList[_dataModel.priority] forState:UIControlStateNormal];
 }
 
@@ -158,18 +198,74 @@
 - (MKTextField *)apnTextField {
     if (!_apnTextField) {
         _apnTextField = [MKCustomUIAdopter customNormalTextFieldWithText:@""
-                                                             placeHolder:@"0-100 Characters"
+                                                             placeHolder:@"0-59 Characters"
                                                                 textType:mk_normal];
-        _apnTextField.maxLength = 100;
+        _apnTextField.maxLength = 59;
         @weakify(self);
         _apnTextField.textChangedBlock = ^(NSString * _Nonnull text) {
             @strongify(self);
-            if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_apnChanged:)]) {
-                [self.delegate ab_networkSettingView_apnChanged:text];
+            if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_textFieldChanged:text:)]) {
+                [self.delegate ab_networkSettingView_textFieldChanged:0 text:text];
             }
         };
     }
     return _apnTextField;
+}
+
+- (UILabel *)userNameLabel {
+    if (!_userNameLabel) {
+        _userNameLabel = [[UILabel alloc] init];
+        _userNameLabel.textAlignment = NSTextAlignmentLeft;
+        _userNameLabel.textColor = DEFAULT_TEXT_COLOR;
+        _userNameLabel.font = MKFont(15.f);
+        _userNameLabel.text = @"Username";
+    }
+    return _userNameLabel;
+}
+
+- (MKTextField *)userNameTextField {
+    if (!_userNameTextField) {
+        _userNameTextField = [MKCustomUIAdopter customNormalTextFieldWithText:@""
+                                                                  placeHolder:@"0-99 Characters"
+                                                                     textType:mk_normal];
+        _userNameTextField.maxLength = 99;
+        @weakify(self);
+        _userNameTextField.textChangedBlock = ^(NSString * _Nonnull text) {
+            @strongify(self);
+            if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_textFieldChanged:text:)]) {
+                [self.delegate ab_networkSettingView_textFieldChanged:1 text:text];
+            }
+        };
+    }
+    return _userNameTextField;
+}
+
+- (UILabel *)psdLabel {
+    if (!_psdLabel) {
+        _psdLabel = [[UILabel alloc] init];
+        _psdLabel.textAlignment = NSTextAlignmentLeft;
+        _psdLabel.textColor = DEFAULT_TEXT_COLOR;
+        _psdLabel.font = MKFont(15.f);
+        _psdLabel.text = @"Password";
+    }
+    return _psdLabel;
+}
+
+- (MKTextField *)psdTextField {
+    if (!_psdTextField) {
+        _psdTextField = [MKCustomUIAdopter customNormalTextFieldWithText:@""
+                                                             placeHolder:@"0-99 Characters"
+                                                                textType:mk_normal];
+        _psdTextField.maxLength = 99;
+        @weakify(self);
+        _psdTextField.textChangedBlock = ^(NSString * _Nonnull text) {
+            @strongify(self);
+            if ([self.delegate respondsToSelector:@selector(ab_networkSettingView_textFieldChanged:text:)]) {
+                [self.delegate ab_networkSettingView_textFieldChanged:2 text:text];
+            }
+        };
+    }
+    return _psdTextField;
 }
 
 - (UILabel *)priorityLabel {

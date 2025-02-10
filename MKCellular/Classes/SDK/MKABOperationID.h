@@ -34,6 +34,7 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskReadNtpUrlOperation,                  //读取NTP服务器
     mk_ab_taskReadNtpSyncIntervalOperation,         //读取NTP同步时间间隔
     mk_ab_taskReadContinuityTransferFunctionStatusOperation,        //读取盲区续传开关状态
+    mk_ab_taskReadICCIDOperation,                   //读取SIM卡 ICCID
     
 #pragma mark - 蓝牙参数读取
     mk_ab_taskReadConnectationNeedPasswordOperation,    //读取连接是否需要密码
@@ -117,10 +118,13 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskReadLCPDOPOperation,                      //读取GPSPDOP配置(L76C)
     
 #pragma mark - 网络通信参数
+    mk_ab_taskReadNetworkApnUsernameOperation,          //读取APN Username
+    mk_ab_taskReadNetworkApnPasswordOperation,          //读取APN Password
     mk_ab_taskReadNetworkApnOperation,                  //读取APN
     mk_ab_taskReadNetworkPriorityOperation,             //读取网络制式
     mk_ab_taskReadNetworkFormatterOperation,             //读取通信数据格式
     mk_ab_taskReadNetworkReconnetIntervalOperation,     //读取网络重连间隔
+    mk_ab_taskReadIMEIOperation,                        //读取IMEI
     
 #pragma mark - MQTT Params
     mk_ab_taskReadServerHostOperation,          //读取MQTT服务器域名
@@ -250,6 +254,8 @@ typedef NS_ENUM(NSInteger, mk_ab_taskOperationID) {
     mk_ab_taskConfigBlePositioningNumberOfMacOperation,     //配置蓝牙定位mac数量
     
 #pragma mark - 网络通信参数
+    mk_ab_taskConfigNetworkApnUsernameOperation,        //配置APN Username
+    mk_ab_taskConfigNetworkApnPasswordOperation,        //配置APN Password
     mk_ab_taskConfigNetworkApnOperation,                //配置APN
     mk_ab_taskConfigNetworkPriorityOperation,           //配置网络制式
     mk_ab_taskConfigNetworkFormatterOperation,          //配置通信数据格式

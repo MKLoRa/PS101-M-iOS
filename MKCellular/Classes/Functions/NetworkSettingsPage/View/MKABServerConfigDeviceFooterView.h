@@ -45,6 +45,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)NSString *apn;
 
+@property (nonatomic, copy)NSString *apnUsername;
+
+@property (nonatomic, copy)NSString *apnPassword;
+
 ///  0:NB-IOT        1:eMTC        2:NB-IOT>>eMTC       3:eMTC>>NB-IOT
 @property (nonatomic, assign)NSInteger priority;
 
@@ -59,7 +63,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 输入框内容发生了改变
 /// @param text 最新的输入框内容
-/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL   5:lwtTopic   6:lwtPayload     7:Network Priority
+/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL   5:lwtTopic   6:lwtPayload     7:APN   8:Network Username  9:Network Password
 - (void)ab_mqtt_serverForDevice_textFieldValueChanged:(NSString *)text textID:(NSInteger)textID;
 
 /// Qos发生改变

@@ -236,7 +236,7 @@ MKABImportServerControllerDelegate>
 
 /// 输入框内容发生了改变
 /// @param text 最新的输入框内容
-/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL  5:lwtTopic   6:lwtPayload
+/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL  5:lwtTopic   6:lwtPayload  7:APN
 - (void)ab_mqtt_serverForDevice_textFieldValueChanged:(NSString *)text textID:(NSInteger)textID {
     if (textID == 0) {
         //keepAlive
@@ -621,6 +621,8 @@ MKABImportServerControllerDelegate>
     self.sslParamsModel.lwtTopic = self.dataModel.lwtTopic;
     self.sslParamsModel.lwtPayload = self.dataModel.lwtPayload;
     self.sslParamsModel.apn = self.dataModel.apn;
+    self.sslParamsModel.apnUsername = self.dataModel.apnUsername;
+    self.sslParamsModel.apnPassword = self.dataModel.apnPassword;
     self.sslParamsModel.priority = self.dataModel.priority;
     
     //动态布局底部footer

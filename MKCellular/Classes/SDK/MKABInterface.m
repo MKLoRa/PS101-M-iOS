@@ -250,6 +250,14 @@
                  failedBlock:failedBlock];
 }
 
++ (void)ab_readICCIDWithSucBlock:(void (^)(id returnData))sucBlock
+                     failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadICCIDOperation
+                     cmdFlag:@"2f"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
 #pragma mark ****************************************蓝牙相关参数************************************************
 
 + (void)ab_readConnectationNeedPasswordWithSucBlock:(void (^)(id returnData))sucBlock
@@ -844,6 +852,21 @@
 }
 
 #pragma mark ****************************************网络参数************************************************
++ (void)ab_readNetworkApnUsernameWithSucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadNetworkApnUsernameOperation
+                     cmdFlag:@"88"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ab_readNetworkApnPasswordWithSucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadNetworkApnPasswordOperation
+                     cmdFlag:@"89"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
 
 + (void)ab_readNetworkApnWithSucBlock:(void (^)(id returnData))sucBlock
                           failedBlock:(void (^)(NSError *error))failedBlock {
@@ -873,6 +896,14 @@
                                        failedBlock:(void (^)(NSError *error))failedBlock {
     [self readDataWithTaskID:mk_ab_taskReadNetworkReconnetIntervalOperation
                      cmdFlag:@"93"
+                    sucBlock:sucBlock
+                 failedBlock:failedBlock];
+}
+
++ (void)ab_readIMEIWithSucBlock:(void (^)(id returnData))sucBlock
+                    failedBlock:(void (^)(NSError *error))failedBlock {
+    [self readDataWithTaskID:mk_ab_taskReadIMEIOperation
+                     cmdFlag:@"94"
                     sucBlock:sucBlock
                  failedBlock:failedBlock];
 }

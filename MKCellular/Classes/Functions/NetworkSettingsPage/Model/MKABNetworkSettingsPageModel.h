@@ -57,6 +57,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, copy)NSString *apn;
 
+@property (nonatomic, copy)NSString *apnUsername;
+
+@property (nonatomic, copy)NSString *apnPassword;
+
 ///  0:NB-IOT        1:eMTC        2:NB-IOT>>eMTC       3:eMTC>>NB-IOT
 @property (nonatomic, assign)NSInteger priority;
 

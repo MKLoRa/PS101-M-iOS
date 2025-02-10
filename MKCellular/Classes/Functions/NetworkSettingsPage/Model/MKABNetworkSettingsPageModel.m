@@ -74,8 +74,14 @@
     if (!ValidStr(self.lwtPayload) || self.lwtPayload.length > 128 || ![self.lwtPayload isAsciiString]) {
         return @"LWT Payload error";
     }
-    if (!self.apn || self.apn.length > 100) {
+    if (!self.apn || self.apn.length > 59) {
         return @"Network APN error";
+    }
+    if (!self.apnUsername || self.apnUsername.length > 99) {
+        return @"Network APN Username error";
+    }
+    if (!self.apnPassword || self.apnPassword.length > 99) {
+        return @"Network APN Password error";
     }
     return @"";
 }
@@ -107,6 +113,8 @@
     self.lwtPayload = model.lwtPayload;
     
     self.apn = model.apn;
+    self.apnUsername = model.apnUsername;
+    self.apnPassword = model.apnPassword;
     self.priority = model.priority;
 }
 
@@ -178,6 +186,14 @@
         }
         if (![self readNetworkApn]) {
             [self operationFailedBlockWithMsg:@"Read Network APN Error" block:failedBlock];
+            return;
+        }
+        if (![self readNetworkApnUsername]) {
+            [self operationFailedBlockWithMsg:@"Read Network APN Username Error" block:failedBlock];
+            return;
+        }
+        if (![self readNetworkApnPassword]) {
+            [self operationFailedBlockWithMsg:@"Read Network APN Password Error" block:failedBlock];
             return;
         }
         if (![self readNetworkPriority]) {
@@ -283,6 +299,14 @@
         }
         if (![self configNetworkApn]) {
             [self operationFailedBlockWithMsg:@"Config Network APN Error" block:failedBlock];
+            return;
+        }
+        if (![self configNetworkApnUsername]) {
+            [self operationFailedBlockWithMsg:@"Config Network APN Username Error" block:failedBlock];
+            return;
+        }
+        if (![self configNetworkApnPassword]) {
+            [self operationFailedBlockWithMsg:@"Config Network APN Password Error" block:failedBlock];
             return;
         }
         if (![self configNetworkPriority]) {
@@ -793,6 +817,56 @@
 - (BOOL)configNetworkApn {
     __block BOOL success = NO;
     [MKABInterface ab_configNetworkApn:self.apn sucBlock:^{
+        success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readNetworkApnUsername {
+    __block BOOL success = NO;
+    [MKABInterface ab_readNetworkApnUsernameWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.apnUsername = returnData[@"result"][@"username"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)configNetworkApnUsername {
+    __block BOOL success = NO;
+    [MKABInterface ab_configNetworkApnUsername:self.apnUsername sucBlock:^{
+        success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readNetworkApnPassword {
+    __block BOOL success = NO;
+    [MKABInterface ab_readNetworkApnPasswordWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.apnPassword = returnData[@"result"][@"password"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)configNetworkApnPassword {
+    __block BOOL success = NO;
+    [MKABInterface ab_configNetworkApnPassword:self.apnPassword sucBlock:^{
         success = YES;
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {

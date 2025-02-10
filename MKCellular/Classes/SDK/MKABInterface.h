@@ -318,6 +318,17 @@ NS_ASSUME_NONNULL_BEGIN
 + (void)ab_readContinuityTransferFunctionStatusWithSucBlock:(void (^)(id returnData))sucBlock
                                                 failedBlock:(void (^)(NSError *error))failedBlock;
 
+/// The ICCID of the SIM Card.
+/*
+    @{
+    @"iccid":@"xxxxx",
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readICCIDWithSucBlock:(void (^)(id returnData))sucBlock
+                     failedBlock:(void (^)(NSError *error))failedBlock;
+
 #pragma mark ****************************************蓝牙相关参数************************************************
 
 /// Is a password required when the device is connected.
@@ -1251,6 +1262,28 @@ NS_ASSUME_NONNULL_BEGIN
                       failedBlock:(void (^)(NSError *error))failedBlock;
 
 #pragma mark ****************************************网络参数************************************************
+/// APN Username.
+/*
+    @{
+    @"username":@"xxxxx",
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readNetworkApnUsernameWithSucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// APN Password.
+/*
+    @{
+    @"password":@"xxxxx",
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readNetworkApnPasswordWithSucBlock:(void (^)(id returnData))sucBlock
+                                  failedBlock:(void (^)(NSError *error))failedBlock;
+
 /// APN.
 /*
     @{
@@ -1294,6 +1327,17 @@ NS_ASSUME_NONNULL_BEGIN
 /// @param failedBlock Failure callback
 + (void)ab_readNetworkReconnetIntervalWithSucBlock:(void (^)(id returnData))sucBlock
                                        failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// The IMEI.
+/*
+    @{
+    @"imei":@"xxxxx",
+ }
+ */
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_readIMEIWithSucBlock:(void (^)(id returnData))sucBlock
+                    failedBlock:(void (^)(NSError *error))failedBlock;
 
 #pragma mark *********************MQTT Params************************
 

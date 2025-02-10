@@ -47,6 +47,10 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property (nonatomic, copy)NSString *manu;
 
+@property (nonatomic, copy)NSString *iccid;
+
+@property (nonatomic, copy)NSString *imei;
+
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 
 @end

@@ -49,6 +49,8 @@ MKABTextButtonCellDelegate>
 
 @property (nonatomic, strong)NSMutableArray *section5List;
 
+@property (nonatomic, strong)NSMutableArray *section6List;
+
 @property (nonatomic, strong)NSMutableArray *headerList;
 
 @property (nonatomic, strong)MKABDeviceInfoModel *dataModel;
@@ -89,11 +91,15 @@ MKABTextButtonCellDelegate>
         MKABDeviceInfoCellModel *cellModel = self.section4List[indexPath.row];
         return [cellModel cellHeightWithContentWidth:kViewWidth];
     }
+    if (indexPath.section == 5) {
+        MKABDeviceInfoCellModel *cellModel = self.section5List[indexPath.row];
+        return [cellModel cellHeightWithContentWidth:kViewWidth];
+    }
     return 44.f;
 }
 
 - (CGFloat)tableView:(UITableView *)tableView heightForHeaderInSection:(NSInteger)section {
-    if (section == 0 || section == 3 || section == 4 || section == 5) {
+    if (section == 0 || section == 3 || section == 4 || section == 5 || section == 6) {
         return 10.f;
     }
     return 0.f;
@@ -106,7 +112,7 @@ MKABTextButtonCellDelegate>
 }
 
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
-    if (indexPath.section == 5 && indexPath.row == 0) {
+    if (indexPath.section == 6 && indexPath.row == 0) {
         //Debugger Mode
         MKABDebuggerController *vc = [[MKABDebuggerController alloc] init];
         vc.macAddress = self.dataModel.macAddress;
@@ -139,6 +145,9 @@ MKABTextButtonCellDelegate>
     if (section == 5) {
         return self.section5List.count;
     }
+    if (section == 6) {
+        return self.section6List.count;
+    }
     return 0;
 }
 
@@ -169,8 +178,13 @@ MKABTextButtonCellDelegate>
         cell.dataModel =  self.section4List[indexPath.row];
         return cell;
     }
+    if (indexPath.section == 5) {
+        MKABDeviceInfoCell *cell = [MKABDeviceInfoCell initCellWithTableView:tableView];
+        cell.dataModel =  self.section5List[indexPath.row];
+        return cell;
+    }
     MKNormalTextCell *cell = [MKNormalTextCell initCellWithTableView:tableView];
-    cell.dataModel =  self.section5List[indexPath.row];
+    cell.dataModel =  self.section6List[indexPath.row];
     return cell;
 }
 
@@ -244,6 +258,15 @@ MKABTextButtonCellDelegate>
         MKABDeviceInfoCellModel *manuModel = self.section4List[2];
         manuModel.rightMsg = self.dataModel.manu;
     }
+    if (ValidStr(self.dataModel.iccid)) {
+        MKABDeviceInfoCellModel *iccidModel = self.section5List[0];
+        iccidModel.rightMsg = self.dataModel.iccid;
+    }
+    
+    if (ValidStr(self.dataModel.imei)) {
+        MKABDeviceInfoCellModel *imeiModel = self.section5List[1];
+        imeiModel.rightMsg = self.dataModel.imei;
+    }
     [self.tableView reloadData];
 }
 
@@ -255,8 +278,9 @@ MKABTextButtonCellDelegate>
     [self loadSection3Datas];
     [self loadSection4Datas];
     [self loadSection5Datas];
+    [self loadSection6Datas];
     
-    for (NSInteger i = 0; i < 6; i ++) {
+    for (NSInteger i = 0; i < 7; i ++) {
         MKTableSectionLineHeaderModel *headerModel = [[MKTableSectionLineHeaderModel alloc] init];
         [self.headerList addObject:headerModel];
     }
@@ -305,10 +329,20 @@ MKABTextButtonCellDelegate>
 }
 
 - (void)loadSection5Datas {
+    MKABDeviceInfoCellModel *cellModel1 = [[MKABDeviceInfoCellModel alloc] init];
+    cellModel1.leftMsg = @"ICCID";
+    [self.section5List addObject:cellModel1];
+    
+    MKABDeviceInfoCellModel *cellModel2 = [[MKABDeviceInfoCellModel alloc] init];
+    cellModel2.leftMsg = @"IEMI";
+    [self.section5List addObject:cellModel2];
+}
+
+- (void)loadSection6Datas {
     MKNormalTextCellModel *cellModel = [[MKNormalTextCellModel alloc] init];
     cellModel.showRightIcon = YES;
     cellModel.leftMsg = @"Debugger Mode";
-    [self.section5List addObject:cellModel];
+    [self.section6List addObject:cellModel];
 }
 
 #pragma mark - UI
@@ -377,6 +411,13 @@ MKABTextButtonCellDelegate>
         _section5List = [NSMutableArray array];
     }
     return _section5List;
+}
+
+- (NSMutableArray *)section6List {
+    if (!_section6List) {
+        _section6List = [NSMutableArray array];
+    }
+    return _section6List;
 }
 
 - (NSMutableArray *)headerList {

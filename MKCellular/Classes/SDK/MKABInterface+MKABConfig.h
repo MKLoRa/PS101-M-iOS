@@ -799,8 +799,24 @@ NS_ASSUME_NONNULL_BEGIN
 
 #pragma mark ****************************************网络功能************************************************
 
+/// Network APN Username.
+/// @param username 0 ~ 99 Characters.
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_configNetworkApnUsername:(NSString *)username
+                           sucBlock:(void (^)(void))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock;
+
+/// Network APN Password.
+/// @param password 0 ~ 99 Characters.
+/// @param sucBlock Success callback
+/// @param failedBlock Failure callback
++ (void)ab_configNetworkApnPassword:(NSString *)password
+                           sucBlock:(void (^)(void))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock;
+
 /// Network APN.
-/// @param apn 0 ~ 100 Characters.
+/// @param apn 0 ~ 59 Characters.
 /// @param sucBlock Success callback
 /// @param failedBlock Failure callback
 + (void)ab_configNetworkApn:(NSString *)apn

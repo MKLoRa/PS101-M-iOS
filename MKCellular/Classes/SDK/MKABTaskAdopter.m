@@ -336,6 +336,14 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
             @"isOn":@(isOn)
         };
         operationID = mk_ab_taskReadContinuityTransferFunctionStatusOperation;
+    }else if ([cmd isEqualToString:@"2f"]) {
+        //读取SIM卡 ICCID
+        NSData *iccidData = [data subdataWithRange:NSMakeRange(4, data.length - 4)];
+        NSString *iccid = [[NSString alloc] initWithData:iccidData encoding:NSUTF8StringEncoding];
+        resultDic = @{
+            @"iccid":(MKValidStr(iccid) ? iccid : @""),
+        };
+        operationID = mk_ab_taskReadICCIDOperation;
     }else if ([cmd isEqualToString:@"30"]) {
         //读取密码开关
         BOOL need = ([content isEqualToString:@"01"]);
@@ -864,6 +872,22 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
             @"pdop":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
         };
         operationID = mk_ab_taskReadLCPDOPOperation;
+    }else if ([cmd isEqualToString:@"88"]) {
+        //读取APN Username
+        NSData *usernameData = [data subdataWithRange:NSMakeRange(4, data.length - 4)];
+        NSString *username = [[NSString alloc] initWithData:usernameData encoding:NSUTF8StringEncoding];
+        resultDic = @{
+            @"username":username,
+        };
+        operationID = mk_ab_taskReadNetworkApnUsernameOperation;
+    }else if ([cmd isEqualToString:@"89"]) {
+        //读取APN Password
+        NSData *psdData = [data subdataWithRange:NSMakeRange(4, data.length - 4)];
+        NSString *password = [[NSString alloc] initWithData:psdData encoding:NSUTF8StringEncoding];
+        resultDic = @{
+            @"password":password,
+        };
+        operationID = mk_ab_taskReadNetworkApnPasswordOperation;
     }else if ([cmd isEqualToString:@"90"]) {
         //读取APN
         NSData *apnData = [data subdataWithRange:NSMakeRange(4, data.length - 4)];
@@ -890,6 +914,14 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
             @"interval":[MKBLEBaseSDKAdopter getDecimalStringWithHex:content range:NSMakeRange(0, content.length)],
         };
         operationID = mk_ab_taskReadNetworkReconnetIntervalOperation;
+    }else if ([cmd isEqualToString:@"94"]) {
+        //读取IMEI
+        NSData *imeiData = [data subdataWithRange:NSMakeRange(4, data.length - 4)];
+        NSString *imei = [[NSString alloc] initWithData:imeiData encoding:NSUTF8StringEncoding];
+        resultDic = @{
+            @"imei":imei,
+        };
+        operationID = mk_ab_taskReadIMEIOperation;
     }else if ([cmd isEqualToString:@"95"]) {
         //读取MQTT服务器域名
         NSString *host = @"";
@@ -1401,6 +1433,12 @@ NSString *const mk_ab_contentKey = @"mk_ab_contentKey";
     }else if ([cmd isEqualToString:@"87"]) {
         //配置PDOP(L76C)
         operationID = mk_ab_taskConfigLCPDOPOperation;
+    }else if ([cmd isEqualToString:@"88"]) {
+        //配置APN Username
+        operationID = mk_ab_taskConfigNetworkApnUsernameOperation;
+    }else if ([cmd isEqualToString:@"89"]) {
+        //配置APN Password
+        operationID = mk_ab_taskConfigNetworkApnPasswordOperation;
     }else if ([cmd isEqualToString:@"90"]) {
         //配置APN
         operationID = mk_ab_taskConfigNetworkApnOperation;

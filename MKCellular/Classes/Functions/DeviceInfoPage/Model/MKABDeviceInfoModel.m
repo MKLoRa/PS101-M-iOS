@@ -52,6 +52,14 @@
             [self operationFailedBlockWithMsg:@"Read voltage error" block:failedBlock];
             return ;
         }
+        if (![self readICCID]) {
+            [self operationFailedBlockWithMsg:@"Read ICCID error" block:failedBlock];
+            return ;
+        }
+        if (![self readIMEI]) {
+            [self operationFailedBlockWithMsg:@"Read IMEI error" block:failedBlock];
+            return ;
+        }
         
         moko_dispatch_main_safe(^{
             sucBlock();
@@ -144,6 +152,32 @@
     [MKABInterface ab_readBatteryVoltageWithSucBlock:^(id  _Nonnull returnData) {
         success = YES;
         self.voltage = [NSString stringWithFormat:@"%.3f%@",[returnData[@"result"][@"voltage"] integerValue] * 0.001,@"V"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readICCID {
+    __block BOOL success = NO;
+    [MKABInterface ab_readICCIDWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.iccid = returnData[@"result"][@"iccid"];
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readIMEI {
+    __block BOOL success = NO;
+    [MKABInterface ab_readIMEIWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.imei = returnData[@"result"][@"imei"];
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {
         dispatch_semaphore_signal(self.semaphore);

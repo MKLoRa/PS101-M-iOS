@@ -1392,11 +1392,42 @@ static NSInteger const maxDataLen = 150;
 }
 
 #pragma mark ****************************************网络功能************************************************
++ (void)ab_configNetworkApnUsername:(NSString *)username
+                           sucBlock:(void (^)(void))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock {
+    if (!username || username.length > 99) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *usernameData = [MKABSDKDataAdopter fetchAsciiCode:username];
+    NSString *length = [MKBLEBaseSDKAdopter fetchHexValue:username.length byteLen:1];
+    NSString *commandString = [NSString stringWithFormat:@"%@%@%@",@"ed0188",length,usernameData];
+    [self configDataWithTaskID:mk_ab_taskConfigNetworkApnUsernameOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
+
++ (void)ab_configNetworkApnPassword:(NSString *)password
+                           sucBlock:(void (^)(void))sucBlock
+                        failedBlock:(void (^)(NSError *error))failedBlock {
+    if (!password || password.length > 99) {
+        [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
+        return;
+    }
+    NSString *passwordData = [MKABSDKDataAdopter fetchAsciiCode:password];
+    NSString *length = [MKBLEBaseSDKAdopter fetchHexValue:password.length byteLen:1];
+    NSString *commandString = [NSString stringWithFormat:@"%@%@%@",@"ed0189",length,passwordData];
+    [self configDataWithTaskID:mk_ab_taskConfigNetworkApnPasswordOperation
+                          data:commandString
+                      sucBlock:sucBlock
+                   failedBlock:failedBlock];
+}
 
 + (void)ab_configNetworkApn:(NSString *)apn
                    sucBlock:(void (^)(void))sucBlock
                 failedBlock:(void (^)(NSError *error))failedBlock {
-    if (!apn || apn.length > 100) {
+    if (!apn || apn.length > 59) {
         [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
         return;
     }
