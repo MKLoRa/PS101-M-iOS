@@ -816,7 +816,7 @@ NS_ASSUME_NONNULL_BEGIN
                         failedBlock:(void (^)(NSError *error))failedBlock;
 
 /// Network APN.
-/// @param apn 0 ~ 59 Characters.
+/// @param apn V1.0.8:0 ~ 59 Characters.V1.0.7:0 ~ 99 Characters
 /// @param sucBlock Success callback
 /// @param failedBlock Failure callback
 + (void)ab_configNetworkApn:(NSString *)apn

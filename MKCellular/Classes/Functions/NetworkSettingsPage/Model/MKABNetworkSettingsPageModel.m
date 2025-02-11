@@ -11,6 +11,8 @@
 #import "MKMacroDefines.h"
 #import "NSString+MKAdd.h"
 
+#import "MKABConnectModel.h"
+
 #import "MKABInterface+MKABConfig.h"
 
 @interface MKABNetworkSettingsPageModel ()
@@ -74,15 +76,23 @@
     if (!ValidStr(self.lwtPayload) || self.lwtPayload.length > 128 || ![self.lwtPayload isAsciiString]) {
         return @"LWT Payload error";
     }
-    if (!self.apn || self.apn.length > 59) {
-        return @"Network APN error";
+    
+    if ([MKABConnectModel shared].is108Later) {
+        if (!self.apn || self.apn.length > 59) {
+            return @"Network APN error";
+        }
+        if (!self.apnUsername || self.apnUsername.length > 99) {
+            return @"Network APN Username error";
+        }
+        if (!self.apnPassword || self.apnPassword.length > 99) {
+            return @"Network APN Password error";
+        }
+    }else {
+        if (!self.apn || self.apn.length > 99) {
+            return @"Network APN error";
+        }
     }
-    if (!self.apnUsername || self.apnUsername.length > 99) {
-        return @"Network APN Username error";
-    }
-    if (!self.apnPassword || self.apnPassword.length > 99) {
-        return @"Network APN Password error";
-    }
+    
     return @"";
 }
 
@@ -188,13 +198,15 @@
             [self operationFailedBlockWithMsg:@"Read Network APN Error" block:failedBlock];
             return;
         }
-        if (![self readNetworkApnUsername]) {
-            [self operationFailedBlockWithMsg:@"Read Network APN Username Error" block:failedBlock];
-            return;
-        }
-        if (![self readNetworkApnPassword]) {
-            [self operationFailedBlockWithMsg:@"Read Network APN Password Error" block:failedBlock];
-            return;
+        if ([MKABConnectModel shared].is108Later) {
+            if (![self readNetworkApnUsername]) {
+                [self operationFailedBlockWithMsg:@"Read Network APN Username Error" block:failedBlock];
+                return;
+            }
+            if (![self readNetworkApnPassword]) {
+                [self operationFailedBlockWithMsg:@"Read Network APN Password Error" block:failedBlock];
+                return;
+            }
         }
         if (![self readNetworkPriority]) {
             [self operationFailedBlockWithMsg:@"Read Network Priority Error" block:failedBlock];
@@ -301,14 +313,17 @@
             [self operationFailedBlockWithMsg:@"Config Network APN Error" block:failedBlock];
             return;
         }
-        if (![self configNetworkApnUsername]) {
-            [self operationFailedBlockWithMsg:@"Config Network APN Username Error" block:failedBlock];
-            return;
+        if ([MKABConnectModel shared].is108Later) {
+            if (![self configNetworkApnUsername]) {
+                [self operationFailedBlockWithMsg:@"Config Network APN Username Error" block:failedBlock];
+                return;
+            }
+            if (![self configNetworkApnPassword]) {
+                [self operationFailedBlockWithMsg:@"Config Network APN Password Error" block:failedBlock];
+                return;
+            }
         }
-        if (![self configNetworkApnPassword]) {
-            [self operationFailedBlockWithMsg:@"Config Network APN Password Error" block:failedBlock];
-            return;
-        }
+        
         if (![self configNetworkPriority]) {
             [self operationFailedBlockWithMsg:@"Config Network Priority Error" block:failedBlock];
             return;

@@ -236,7 +236,7 @@ MKABImportServerControllerDelegate>
 
 /// 输入框内容发生了改变
 /// @param text 最新的输入框内容
-/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL  5:lwtTopic   6:lwtPayload  7:APN
+/// @param textID 0:keepAlive    1:userName     2:password    3:deviceID   4:ntpURL  5:lwtTopic   6:lwtPayload  7:APN 8:APN Username  9:APN Password
 - (void)ab_mqtt_serverForDevice_textFieldValueChanged:(NSString *)text textID:(NSInteger)textID {
     if (textID == 0) {
         //keepAlive
@@ -272,6 +272,18 @@ MKABImportServerControllerDelegate>
         //APN
         self.dataModel.apn = text;
         self.sslParamsModel.apn = text;
+        return;
+    }
+    if (textID == 8) {
+        //APN Username
+        self.dataModel.apnUsername = text;
+        self.sslParamsModel.apnUsername = text;
+        return;
+    }
+    if (textID == 9) {
+        //APN Password
+        self.dataModel.apnPassword = text;
+        self.sslParamsModel.apnPassword = text;
         return;
     }
 }

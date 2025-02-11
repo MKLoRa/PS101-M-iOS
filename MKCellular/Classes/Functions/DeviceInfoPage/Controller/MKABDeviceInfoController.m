@@ -143,7 +143,7 @@ MKABTextButtonCellDelegate>
         return self.section4List.count;
     }
     if (section == 5) {
-        return self.section5List.count;
+        return ([MKABConnectModel shared].is108Later ? self.section5List.count : 0);
     }
     if (section == 6) {
         return self.section6List.count;

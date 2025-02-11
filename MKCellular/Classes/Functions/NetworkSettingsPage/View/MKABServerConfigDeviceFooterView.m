@@ -15,6 +15,8 @@
 
 #import "MKTextField.h"
 
+#import "MKABConnectModel.h"
+
 #import "MKMQTTGeneralParamsView.h"
 
 #import "MKABMQTTSSLForDeviceView.h"
@@ -319,7 +321,12 @@ MKABNetworkSettingViewDelegate>
     [self.networkSettingView mas_remakeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
-        make.height.mas_equalTo(200.f);
+        if ([MKABConnectModel shared].is108Later) {
+            make.height.mas_equalTo(200.f);
+        }else {
+            make.height.mas_equalTo(145.f);
+        }
+        
         make.bottom.mas_equalTo(self.settingView.mas_top).mas_offset(-30.f);
     }];
     [self.settingView mas_makeConstraints:^(MASConstraintMaker *make) {
@@ -456,7 +463,7 @@ MKABNetworkSettingViewDelegate>
         textID = 9;
     }
     if ([self.delegate respondsToSelector:@selector(ab_mqtt_serverForDevice_textFieldValueChanged:textID:)]) {
-        [self.delegate ab_mqtt_serverForDevice_textFieldValueChanged:text textID:fieldNo];
+        [self.delegate ab_mqtt_serverForDevice_textFieldValueChanged:text textID:textID];
     }
 }
 

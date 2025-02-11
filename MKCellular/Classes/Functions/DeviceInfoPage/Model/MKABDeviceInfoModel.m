@@ -10,6 +10,8 @@
 
 #import "MKMacroDefines.h"
 
+#import "MKABConnectModel.h"
+
 #import "MKABInterface.h"
 
 @interface MKABDeviceInfoModel ()
@@ -52,13 +54,15 @@
             [self operationFailedBlockWithMsg:@"Read voltage error" block:failedBlock];
             return ;
         }
-        if (![self readICCID]) {
-            [self operationFailedBlockWithMsg:@"Read ICCID error" block:failedBlock];
-            return ;
-        }
-        if (![self readIMEI]) {
-            [self operationFailedBlockWithMsg:@"Read IMEI error" block:failedBlock];
-            return ;
+        if ([MKABConnectModel shared].is108Later) {
+            if (![self readICCID]) {
+                [self operationFailedBlockWithMsg:@"Read ICCID error" block:failedBlock];
+                return ;
+            }
+            if (![self readIMEI]) {
+                [self operationFailedBlockWithMsg:@"Read IMEI error" block:failedBlock];
+                return ;
+            }
         }
         
         moko_dispatch_main_safe(^{

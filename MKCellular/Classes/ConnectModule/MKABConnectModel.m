@@ -69,6 +69,10 @@
             return;
         }
         self.deviceType = deviceType;
+        if (![self readFirmware]) {
+            [self operationFailedMsg:@"Read Firmware Error" completeBlock:failedBlock];
+            return;
+        }
         moko_dispatch_main_safe(^{
             if (sucBlock) {
                 sucBlock();
@@ -119,6 +123,23 @@
     long long recordTime = [[NSDate date] timeIntervalSince1970];
     [MKABInterface ab_configDeviceTime:recordTime sucBlock:^{
         success = YES;
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readFirmware {
+    __block BOOL success = NO;
+    [MKABInterface ab_readFirmwareWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        NSString *firmware = returnData[@"result"][@"firmware"];
+        firmware = [firmware stringByReplacingOccurrencesOfString:@"." withString:@""];
+        firmware = [firmware stringByReplacingOccurrencesOfString:@"V" withString:@""];
+        firmware = [firmware stringByReplacingOccurrencesOfString:@"v" withString:@""];
+        self.is108Later = ([firmware integerValue] >= 108);
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {
         dispatch_semaphore_signal(self.semaphore);

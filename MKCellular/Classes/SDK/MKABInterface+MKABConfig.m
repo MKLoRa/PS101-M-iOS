@@ -1427,7 +1427,7 @@ static NSInteger const maxDataLen = 150;
 + (void)ab_configNetworkApn:(NSString *)apn
                    sucBlock:(void (^)(void))sucBlock
                 failedBlock:(void (^)(NSError *error))failedBlock {
-    if (!apn || apn.length > 59) {
+    if (!apn || apn.length > 99) {
         [MKBLEBaseSDKAdopter operationParamsErrorBlock:failedBlock];
         return;
     }

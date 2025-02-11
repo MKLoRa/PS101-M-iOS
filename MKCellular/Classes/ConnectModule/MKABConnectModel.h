@@ -21,6 +21,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 设备类型,   @"00":L76  @"01":LR1110    
 @property (nonatomic, copy, readonly)NSString *deviceType;
 
+/// 1.0.8版本固件才支持APN的Username和Password功能，APN范围也有变化，从99变为59，设备信息页面多了IMEI和ICCID功能
+@property (nonatomic, assign)BOOL is108Later;
+
 /// 连接设备
 /// @param peripheral 设备
 /// @param password 密码
