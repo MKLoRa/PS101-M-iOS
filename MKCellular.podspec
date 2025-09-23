@@ -120,6 +120,12 @@ TODO: Add long description of the pod here.
     ss.dependency 'MKCustomUIModule'
   end
   
+  s.subspec 'LoginManager' do |ss|
+    ss.source_files = 'MKCellular/Classes/LoginManager/**'
+  
+    ss.dependency 'MKIotCloudManager'
+  end
+  
   s.subspec 'Functions' do |ss|
     
     ss.subspec 'AboutPage' do |sss|
@@ -537,7 +543,9 @@ TODO: Add long description of the pod here.
         ssss.source_files = 'MKCellular/Classes/Functions/NetworkPage/Controller/**'
         
         ssss.dependency 'MKCellular/Functions/NetworkPage/Model'
+        
         ssss.dependency 'MKCellular/Functions/NetworkSettingsPage/Controller'
+        ssss.dependency 'MKCellular/Functions/SyncDevicePage/Controller'
       end
       
       sss.subspec 'Model' do |ssss|
@@ -673,6 +681,23 @@ TODO: Add long description of the pod here.
       end
     end
     
+    ss.subspec 'SyncDevicePage' do |sss|
+      sss.subspec 'Controller' do |ssss|
+        ssss.source_files = 'MKCellular/Classes/Functions/SyncDevicePage/Controller/**'
+        
+        ssss.dependency 'MKCellular/Functions/SyncDevicePage/Model'
+        ssss.dependency 'MKCellular/Functions/SyncDevicePage/View'
+      end
+      
+      sss.subspec 'Model' do |ssss|
+        ssss.source_files = 'MKCellular/Classes/Functions/SyncDevicePage/Model/**'
+      end
+      
+      sss.subspec 'View' do |ssss|
+        ssss.source_files = 'MKCellular/Classes/Functions/SyncDevicePage/View/**'
+      end
+    end
+    
     ss.subspec 'SynDataPage' do |sss|
       sss.subspec 'Controller' do |ssss|
         ssss.source_files = 'MKCellular/Classes/Functions/SynDataPage/Controller/**'
@@ -745,6 +770,7 @@ TODO: Add long description of the pod here.
     ss.dependency 'MKCellular/CTMediator'
     ss.dependency 'MKCellular/ConnectModule'
     ss.dependency 'MKCellular/Expand'
+    ss.dependency 'MKCellular/LoginManager'
     
     ss.dependency 'MKBaseModuleLibrary'
     ss.dependency 'MKCustomUIModule'

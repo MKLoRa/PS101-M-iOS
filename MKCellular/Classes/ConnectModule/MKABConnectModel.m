@@ -26,6 +26,8 @@
 /// 设备类型
 @property (nonatomic, copy)NSString *deviceType;
 
+@property (nonatomic, copy)NSString *macAddress;
+
 @end
 
 @implementation MKABConnectModel
@@ -71,6 +73,10 @@
         self.deviceType = deviceType;
         if (![self readFirmware]) {
             [self operationFailedMsg:@"Read Firmware Error" completeBlock:failedBlock];
+            return;
+        }
+        if (![self readMacAddress]) {
+            [self operationFailedMsg:@"Read mac address error" completeBlock:failedBlock];
             return;
         }
         moko_dispatch_main_safe(^{
@@ -140,6 +146,19 @@
         firmware = [firmware stringByReplacingOccurrencesOfString:@"V" withString:@""];
         firmware = [firmware stringByReplacingOccurrencesOfString:@"v" withString:@""];
         self.is108Later = ([firmware integerValue] >= 108);
+        dispatch_semaphore_signal(self.semaphore);
+    } failedBlock:^(NSError * _Nonnull error) {
+        dispatch_semaphore_signal(self.semaphore);
+    }];
+    dispatch_semaphore_wait(self.semaphore, DISPATCH_TIME_FOREVER);
+    return success;
+}
+
+- (BOOL)readMacAddress {
+    __block BOOL success = NO;
+    [MKABInterface ab_readMacAddressWithSucBlock:^(id  _Nonnull returnData) {
+        success = YES;
+        self.macAddress = returnData[@"result"][@"macAddress"];
         dispatch_semaphore_signal(self.semaphore);
     } failedBlock:^(NSError * _Nonnull error) {
         dispatch_semaphore_signal(self.semaphore);

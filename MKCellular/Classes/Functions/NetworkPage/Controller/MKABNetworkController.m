@@ -19,11 +19,17 @@
 #import "MKHudManager.h"
 #import "MKNormalTextCell.h"
 #import "MKTextFieldCell.h"
+#import "MKCustomUIAdopter.h"
+
+#import "MKIoTCloudAccountLoginAlertView.h"
+#import "MKIoTLoginService.h"
 
 #import "MKABNetworkPageModel.h"
 
-#import "MKABNetworkSettingsController.h"
+#import "MKABUserLoginManager.h"
 
+#import "MKABNetworkSettingsController.h"
+#import "MKABSyncDeviceController.h"
 
 @interface MKABNetworkController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -132,6 +138,23 @@ MKTextFieldCellDelegate>
     }
 }
 
+#pragma mark - event method
+- (void)syncButtonPressed {
+    if (ValidStr([MKABUserLoginManager shared].password)) {
+        //已经登陆过
+        [self login:[MKABUserLoginManager shared].isHome username:[MKABUserLoginManager shared].username password:[MKABUserLoginManager shared].password];
+        return;
+    }
+    MKIoTCloudAccountLoginAlertViewModel *viewModel = [[MKIoTCloudAccountLoginAlertViewModel alloc] init];
+    viewModel.account = [MKABUserLoginManager shared].username;
+    viewModel.isHome = [MKABUserLoginManager shared].isHome;
+    viewModel.password = [MKABUserLoginManager shared].password;
+    MKIoTCloudAccountLoginAlertView *alertView = [[MKIoTCloudAccountLoginAlertView alloc] init];
+    [alertView showViewWithModel:viewModel completeBlock:^(NSString * _Nonnull account, NSString * _Nonnull password, BOOL isHome) {
+        [self login:isHome username:account password:password];
+    }];
+}
+
 #pragma mark - interface
 - (void)readDataFromDevice {
     [[MKHudManager share] showHUDWithTitle:@"Reading..." inView:self.view isPenetration:NO];
@@ -142,6 +165,21 @@ MKTextFieldCellDelegate>
         [self updateCellValues];
     } failedBlock:^(NSError * _Nonnull error) {
         @strongify(self);
+        [[MKHudManager share] hide];
+        [self.view showCentralToast:error.userInfo[@"errorInfo"]];
+    }];
+}
+
+#pragma mark - private method
+- (void)login:(BOOL)isHome username:(NSString *)username password:(NSString *)password {
+    [[MKHudManager share] showHUDWithTitle:@"Login..." inView:self.view isPenetration:NO];
+    [[MKIoTLoginService share] loginWithUsername:username password:password isHome:isHome sucBlock:^(id returnData) {
+        [[MKHudManager share] hide];
+        [[MKABUserLoginManager shared] syncLoginDataWithHome:isHome username:username password:password];
+        MKABSyncDeviceController *vc = [[MKABSyncDeviceController alloc] init];
+        vc.token = SafeStr(returnData[@"data"][@"access_token"]);
+        [self.navigationController pushViewController:vc animated:YES];
+    } failBlock:^(NSError *error) {
         [[MKHudManager share] hide];
         [self.view showCentralToast:error.userInfo[@"errorInfo"]];
     }];
@@ -200,12 +238,20 @@ MKTextFieldCellDelegate>
 - (void)loadSubViews {
     self.defaultTitle = @"Network";
     [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABNetworkController", @"ab_slotSaveIcon.png") forState:UIControlStateNormal];
+    UIView *footView = [self tableFooter];
+    [self.view addSubview:footView];
+    [footView mas_makeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(0);
+        make.right.mas_equalTo(0);
+        make.height.mas_equalTo(100.f);
+        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+    }];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);
         make.right.mas_equalTo(0);
         make.top.mas_equalTo(self.view.mas_safeAreaLayoutGuideTop);
-        make.bottom.mas_equalTo(self.view.mas_safeAreaLayoutGuideBottom);
+        make.bottom.mas_equalTo(footView.mas_top);
     }];
 }
 
@@ -240,5 +286,22 @@ MKTextFieldCellDelegate>
     return _dataModel;
 }
 
+- (UIView *)tableFooter {
+    UIView *footView = [[UIView alloc] init];
+    footView.backgroundColor = COLOR_WHITE_MACROS;
+    
+    UIButton *syncButton = [MKCustomUIAdopter customButtonWithTitle:@"Sync devices to cloud"
+                                                             target:self
+                                                             action:@selector(syncButtonPressed)];
+    [footView addSubview:syncButton];
+    [syncButton mas_makeConstraints:^(MASConstraintMaker *make) {
+        make.left.mas_equalTo(30.f);
+        make.right.mas_equalTo(-30.f);
+        make.centerY.mas_equalTo(footView.mas_centerY);
+        make.height.mas_equalTo(40.f);
+    }];
+    
+    return footView;
+}
 
 @end

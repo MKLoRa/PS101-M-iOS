@@ -59,6 +59,7 @@ PODS:
     - MKCellular/DatabaseManager (= 0.0.1)
     - MKCellular/Expand (= 0.0.1)
     - MKCellular/Functions (= 0.0.1)
+    - MKCellular/LoginManager (= 0.0.1)
     - MKCellular/SDK (= 0.0.1)
     - MKCellular/Target (= 0.0.1)
   - MKCellular/ConnectModule (0.0.1):
@@ -158,11 +159,13 @@ PODS:
     - MKCellular/Functions/SelftestPage (= 0.0.1)
     - MKCellular/Functions/SosAlarmSettingsPage (= 0.0.1)
     - MKCellular/Functions/StandbyModePage (= 0.0.1)
+    - MKCellular/Functions/SyncDevicePage (= 0.0.1)
     - MKCellular/Functions/SynDataPage (= 0.0.1)
     - MKCellular/Functions/TabBarPage (= 0.0.1)
     - MKCellular/Functions/TimingModePage (= 0.0.1)
     - MKCellular/Functions/UpdatePage (= 0.0.1)
     - MKCellular/Functions/WifiFixPage (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -175,6 +178,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/AboutPage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -186,6 +190,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -200,6 +205,7 @@ PODS:
     - MKCellular/Functions/AlarmFunctionPage/Controller (= 0.0.1)
     - MKCellular/Functions/AlarmFunctionPage/Model (= 0.0.1)
     - MKCellular/Functions/AlarmFunctionPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -215,6 +221,7 @@ PODS:
     - MKCellular/Functions/AlarmFunctionPage/View
     - MKCellular/Functions/AlertAlarmSettingsPage/Controller
     - MKCellular/Functions/SosAlarmSettingsPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -226,6 +233,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -237,6 +245,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -250,6 +259,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/AlertAlarmSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/AlertAlarmSettingsPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -262,6 +272,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/AlarmFunctionPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -273,6 +284,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -285,6 +297,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/AuxiliaryPage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -300,6 +313,7 @@ PODS:
     - MKCellular/Functions/AxisDataReport/Controller
     - MKCellular/Functions/DownlinkPage/Controller
     - MKCellular/Functions/ManDownPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -313,6 +327,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/AxisDataReport/Controller (= 0.0.1)
     - MKCellular/Functions/AxisDataReport/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -325,6 +340,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/AxisDataReport/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -336,6 +352,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -349,6 +366,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/AxisSettingPage/Controller (= 0.0.1)
     - MKCellular/Functions/AxisSettingPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -361,6 +379,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/AxisSettingPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -372,6 +391,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -386,6 +406,7 @@ PODS:
     - MKCellular/Functions/BleFixPage/Controller (= 0.0.1)
     - MKCellular/Functions/BleFixPage/Model (= 0.0.1)
     - MKCellular/Functions/BleFixPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -400,6 +421,7 @@ PODS:
     - MKCellular/Functions/BleFixPage/Model
     - MKCellular/Functions/BleFixPage/View
     - MKCellular/Functions/FilterPages
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -411,6 +433,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -422,6 +445,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -436,6 +460,7 @@ PODS:
     - MKCellular/Functions/BleSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/BleSettingsPage/Model (= 0.0.1)
     - MKCellular/Functions/BleSettingsPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -449,6 +474,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/BleSettingsPage/Model
     - MKCellular/Functions/BleSettingsPage/View
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -460,6 +486,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -471,6 +498,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -484,6 +512,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/DebuggerPage/Controller (= 0.0.1)
     - MKCellular/Functions/DebuggerPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -496,6 +525,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/DebuggerPage/View
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -507,6 +537,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -520,6 +551,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/DeviceInfoPage/Controller (= 0.0.1)
     - MKCellular/Functions/DeviceInfoPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -535,6 +567,7 @@ PODS:
     - MKCellular/Functions/DeviceInfoPage/Model
     - MKCellular/Functions/SelftestPage/Controller
     - MKCellular/Functions/UpdatePage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -546,6 +579,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -558,6 +592,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/DeviceModePage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -573,6 +608,7 @@ PODS:
     - MKCellular/Functions/PeriodicModePage/Controller
     - MKCellular/Functions/StandbyModePage/Controller
     - MKCellular/Functions/TimingModePage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -586,6 +622,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/DeviceSettingPage/Controller (= 0.0.1)
     - MKCellular/Functions/DeviceSettingPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -603,6 +640,7 @@ PODS:
     - MKCellular/Functions/NtpSettingPage/Controller
     - MKCellular/Functions/OnOffSettingsPage/Controller
     - MKCellular/Functions/SynDataPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -614,6 +652,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -626,6 +665,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/DownlinkPage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -637,6 +677,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -659,6 +700,7 @@ PODS:
     - MKCellular/Functions/FilterPages/FilterByTLMPage (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByUIDPage (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByURLPage (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -672,6 +714,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByAdvNamePage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByAdvNamePage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -684,6 +727,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByAdvNamePage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -695,6 +739,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -709,6 +754,7 @@ PODS:
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Header (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -722,6 +768,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Header
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -733,6 +780,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -745,6 +793,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBeaconPage/Header
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -758,6 +807,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -770,6 +820,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -781,6 +832,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -794,6 +846,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBXPTagPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByBXPTagPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -806,6 +859,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByBXPTagPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -817,6 +871,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -830,6 +885,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByMacPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByMacPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -842,6 +898,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByMacPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -853,6 +910,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -866,6 +924,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByOtherPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByOtherPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -878,6 +937,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByOtherPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -889,6 +949,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -902,6 +963,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByPirPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByPirPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -914,6 +976,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByPirPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -925,6 +988,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -938,6 +1002,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByRawDataPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByRawDataPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -958,6 +1023,7 @@ PODS:
     - MKCellular/Functions/FilterPages/FilterByTLMPage/Controller
     - MKCellular/Functions/FilterPages/FilterByUIDPage/Controller
     - MKCellular/Functions/FilterPages/FilterByURLPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -969,6 +1035,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -982,6 +1049,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByTLMPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByTLMPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -994,6 +1062,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByTLMPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1005,6 +1074,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1018,6 +1088,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByUIDPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByUIDPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1030,6 +1101,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByUIDPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1041,6 +1113,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1054,6 +1127,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByURLPage/Controller (= 0.0.1)
     - MKCellular/Functions/FilterPages/FilterByURLPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1066,6 +1140,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/FilterPages/FilterByURLPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1077,6 +1152,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1090,6 +1166,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/GeneralPage/Controller (= 0.0.1)
     - MKCellular/Functions/GeneralPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1106,6 +1183,7 @@ PODS:
     - MKCellular/Functions/BleSettingsPage/Controller
     - MKCellular/Functions/DeviceModePage/Controller
     - MKCellular/Functions/GeneralPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1117,6 +1195,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1130,6 +1209,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/IndicatorSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/IndicatorSettingsPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1142,6 +1222,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/IndicatorSettingsPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1153,6 +1234,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1166,6 +1248,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/LCGpsFixPage/Controller (= 0.0.1)
     - MKCellular/Functions/LCGpsFixPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1178,6 +1261,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/LCGpsFixPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1189,6 +1273,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1202,6 +1287,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/ManDownPage/Controller (= 0.0.1)
     - MKCellular/Functions/ManDownPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1214,6 +1300,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/ManDownPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1225,6 +1312,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1238,6 +1326,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/MotionModePage/Controller (= 0.0.1)
     - MKCellular/Functions/MotionModePage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1250,6 +1339,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/MotionModePage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1261,6 +1351,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1274,6 +1365,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/NetworkPage/Controller (= 0.0.1)
     - MKCellular/Functions/NetworkPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1287,6 +1379,8 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/NetworkPage/Model
     - MKCellular/Functions/NetworkSettingsPage/Controller
+    - MKCellular/Functions/SyncDevicePage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1298,6 +1392,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1312,6 +1407,7 @@ PODS:
     - MKCellular/Functions/NetworkSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/NetworkSettingsPage/Model (= 0.0.1)
     - MKCellular/Functions/NetworkSettingsPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1324,6 +1420,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/NetworkSettingsPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1335,6 +1432,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1346,6 +1444,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1359,6 +1458,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/NtpSettingPage/Controller (= 0.0.1)
     - MKCellular/Functions/NtpSettingPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1371,6 +1471,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/NtpSettingPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1382,6 +1483,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1395,6 +1497,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/OnOffSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/OnOffSettingsPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1407,6 +1510,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/OnOffSettingsPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1418,6 +1522,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1431,6 +1536,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/PeriodicModePage/Controller (= 0.0.1)
     - MKCellular/Functions/PeriodicModePage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1443,6 +1549,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/PeriodicModePage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1454,6 +1561,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1466,6 +1574,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/PositionPage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1480,6 +1589,7 @@ PODS:
     - MKCellular/Functions/BleFixPage/Controller
     - MKCellular/Functions/LCGpsFixPage/Controller
     - MKCellular/Functions/WifiFixPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1494,6 +1604,7 @@ PODS:
     - MKCellular/Functions/ScanPage/Controller (= 0.0.1)
     - MKCellular/Functions/ScanPage/Model (= 0.0.1)
     - MKCellular/Functions/ScanPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1508,6 +1619,7 @@ PODS:
     - MKCellular/Functions/ScanPage/Model
     - MKCellular/Functions/ScanPage/View
     - MKCellular/Functions/TabBarPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1519,6 +1631,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1531,6 +1644,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/ScanPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1545,6 +1659,7 @@ PODS:
     - MKCellular/Functions/SelftestPage/Controller (= 0.0.1)
     - MKCellular/Functions/SelftestPage/Model (= 0.0.1)
     - MKCellular/Functions/SelftestPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1558,6 +1673,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/SelftestPage/Model
     - MKCellular/Functions/SelftestPage/View
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1569,6 +1685,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1580,6 +1697,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1593,6 +1711,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/SosAlarmSettingsPage/Controller (= 0.0.1)
     - MKCellular/Functions/SosAlarmSettingsPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1605,6 +1724,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/SosAlarmSettingsPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1616,6 +1736,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1629,6 +1750,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/StandbyModePage/Controller (= 0.0.1)
     - MKCellular/Functions/StandbyModePage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1641,6 +1763,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/StandbyModePage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1652,6 +1775,60 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
+    - MKCellular/SDK
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKCellular/Functions/SyncDevicePage (0.0.1):
+    - HHTransition
+    - iOSDFULibrary (= 4.13.0)
+    - MKBaseModuleLibrary
+    - MKCellular/ConnectModule
+    - MKCellular/CTMediator
+    - MKCellular/DatabaseManager
+    - MKCellular/Expand
+    - MKCellular/Functions/SyncDevicePage/Controller (= 0.0.1)
+    - MKCellular/Functions/SyncDevicePage/Model (= 0.0.1)
+    - MKCellular/Functions/SyncDevicePage/View (= 0.0.1)
+    - MKCellular/LoginManager
+    - MKCellular/SDK
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKCellular/Functions/SyncDevicePage/Controller (0.0.1):
+    - HHTransition
+    - iOSDFULibrary (= 4.13.0)
+    - MKBaseModuleLibrary
+    - MKCellular/ConnectModule
+    - MKCellular/CTMediator
+    - MKCellular/DatabaseManager
+    - MKCellular/Expand
+    - MKCellular/Functions/SyncDevicePage/Model
+    - MKCellular/Functions/SyncDevicePage/View
+    - MKCellular/LoginManager
+    - MKCellular/SDK
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKCellular/Functions/SyncDevicePage/Model (0.0.1):
+    - HHTransition
+    - iOSDFULibrary (= 4.13.0)
+    - MKBaseModuleLibrary
+    - MKCellular/ConnectModule
+    - MKCellular/CTMediator
+    - MKCellular/DatabaseManager
+    - MKCellular/Expand
+    - MKCellular/LoginManager
+    - MKCellular/SDK
+    - MKCustomUIModule
+    - MLInputDodger
+  - MKCellular/Functions/SyncDevicePage/View (0.0.1):
+    - HHTransition
+    - iOSDFULibrary (= 4.13.0)
+    - MKBaseModuleLibrary
+    - MKCellular/ConnectModule
+    - MKCellular/CTMediator
+    - MKCellular/DatabaseManager
+    - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1665,6 +1842,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/SynDataPage/Controller (= 0.0.1)
     - MKCellular/Functions/SynDataPage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1677,6 +1855,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/SynDataPage/View
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1688,6 +1867,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1700,6 +1880,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/TabBarPage/Controller (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1715,6 +1896,7 @@ PODS:
     - MKCellular/Functions/GeneralPage/Controller
     - MKCellular/Functions/NetworkPage/Controller
     - MKCellular/Functions/PositionPage/Controller
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1729,6 +1911,7 @@ PODS:
     - MKCellular/Functions/TimingModePage/Controller (= 0.0.1)
     - MKCellular/Functions/TimingModePage/Model (= 0.0.1)
     - MKCellular/Functions/TimingModePage/View (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1742,6 +1925,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/TimingModePage/Model
     - MKCellular/Functions/TimingModePage/View
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1753,6 +1937,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1764,6 +1949,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1777,6 +1963,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/UpdatePage/Controller (= 0.0.1)
     - MKCellular/Functions/UpdatePage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1789,6 +1976,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/UpdatePage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1800,6 +1988,7 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1813,6 +2002,7 @@ PODS:
     - MKCellular/Expand
     - MKCellular/Functions/WifiFixPage/Controller (= 0.0.1)
     - MKCellular/Functions/WifiFixPage/Model (= 0.0.1)
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1825,6 +2015,7 @@ PODS:
     - MKCellular/DatabaseManager
     - MKCellular/Expand
     - MKCellular/Functions/WifiFixPage/Model
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
@@ -1836,9 +2027,12 @@ PODS:
     - MKCellular/CTMediator
     - MKCellular/DatabaseManager
     - MKCellular/Expand
+    - MKCellular/LoginManager
     - MKCellular/SDK
     - MKCustomUIModule
     - MLInputDodger
+  - MKCellular/LoginManager (0.0.1):
+    - MKIotCloudManager
   - MKCellular/SDK (0.0.1):
     - MKBaseBleModule
   - MKCellular/Target (0.0.1):
@@ -2205,6 +2399,30 @@ PODS:
     - MJRefresh
     - MKBaseModuleLibrary
     - MKCustomUIModule/View/MKTextField
+  - MKIotCloudManager (0.0.12):
+    - MKIotCloudManager/SDK (= 0.0.12)
+    - MKIotCloudManager/View (= 0.0.12)
+  - MKIotCloudManager/SDK (0.0.12):
+    - MKIotCloudManager/SDK/Config (= 0.0.12)
+    - MKIotCloudManager/SDK/MKNetwork (= 0.0.12)
+    - MKIotCloudManager/SDK/NetworkService (= 0.0.12)
+  - MKIotCloudManager/SDK/Config (0.0.12)
+  - MKIotCloudManager/SDK/MKNetwork (0.0.12):
+    - MKBaseModuleLibrary
+    - MKIotCloudManager/SDK/Config
+  - MKIotCloudManager/SDK/NetworkService (0.0.12):
+    - MKBaseModuleLibrary
+    - MKIotCloudManager/SDK/Config
+    - MKIotCloudManager/SDK/MKNetwork
+  - MKIotCloudManager/View (0.0.12):
+    - MKIotCloudManager/View/AccountLoginAlertView (= 0.0.12)
+    - MKIotCloudManager/View/ExitAccountAlertView (= 0.0.12)
+  - MKIotCloudManager/View/AccountLoginAlertView (0.0.12):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
+  - MKIotCloudManager/View/ExitAccountAlertView (0.0.12):
+    - MKBaseModuleLibrary
+    - MKCustomUIModule
   - MLInputDodger (1.5.2)
   - SSZipArchive (2.4.3)
   - Toast (4.1.1)
@@ -2215,7 +2433,7 @@ DEPENDENCIES:
   - MKCellular (from `../`)
 
 SPEC REPOS:
-  https://github.com/CocoaPods/Specs.git:
+  trunk:
     - CircleProgressBar
     - CTMediator
     - FMDB
@@ -2227,6 +2445,7 @@ SPEC REPOS:
     - MKBaseBleModule
     - MKBaseModuleLibrary
     - MKCustomUIModule
+    - MKIotCloudManager
     - MLInputDodger
     - SSZipArchive
     - Toast
@@ -2248,14 +2467,15 @@ SPEC CHECKSUMS:
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: 2b79bcae588c755588413fbb643b510253271b23
-  MKCellular: 3b772ca04175964cf3196d032e7475ebdbf2aadd
+  MKCellular: 1bf50e23f582068d0103d17526c79a6b2adbfcce
   MKCustomUIModule: 8426eba1d3178b06d92741d31da32502920fb8fa
+  MKIotCloudManager: 241bd4bb7fae48e6b031c69a40c26637aabe67be
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
   SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
   Toast: 1f5ea13423a1e6674c4abdac5be53587ae481c4e
   WRNavigationBar: 10bfdf96addf14d640d07c2ef08a029c18d8af10
   ZIPFoundation: b1f0de4eed33e74a676f76e12559ab6b75990197
 
-PODFILE CHECKSUM: 34d679152a5901aa292f915d8c9054fa35272f02
+PODFILE CHECKSUM: 93c6f5eeeade35338706ee0fabd31b434b28005d
 
-COCOAPODS: 1.16.1
+COCOAPODS: 1.16.2
