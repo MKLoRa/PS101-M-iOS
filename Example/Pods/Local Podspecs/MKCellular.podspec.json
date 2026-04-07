@@ -28,15 +28,23 @@
       "name": "CTMediator",
       "source_files": "MKCellular/Classes/CTMediator/**",
       "dependencies": {
-        "MKBaseModuleLibrary": [],
-        "CTMediator": []
+        "MKBaseModuleLibrary": [
+
+        ],
+        "CTMediator": [
+
+        ]
       }
     },
     {
       "name": "DatabaseManager",
       "dependencies": {
-        "MKBaseModuleLibrary": [],
-        "FMDB": []
+        "MKBaseModuleLibrary": [
+
+        ],
+        "FMDB": [
+
+        ]
       },
       "subspecs": [
         {
@@ -53,29 +61,41 @@
       "name": "SDK",
       "source_files": "MKCellular/Classes/SDK/**",
       "dependencies": {
-        "MKBaseBleModule": []
+        "MKBaseBleModule": [
+
+        ]
       }
     },
     {
       "name": "Target",
       "source_files": "MKCellular/Classes/Target/**",
       "dependencies": {
-        "MKCellular/Functions": []
+        "MKCellular/Functions": [
+
+        ]
       }
     },
     {
       "name": "ConnectModule",
       "source_files": "MKCellular/Classes/ConnectModule/**",
       "dependencies": {
-        "MKCellular/SDK": [],
-        "MKBaseModuleLibrary": []
+        "MKCellular/SDK": [
+
+        ],
+        "MKBaseModuleLibrary": [
+
+        ]
       }
     },
     {
       "name": "Expand",
       "dependencies": {
-        "MKBaseModuleLibrary": [],
-        "MKCustomUIModule": []
+        "MKBaseModuleLibrary": [
+
+        ],
+        "MKCustomUIModule": [
+
+        ]
       },
       "subspecs": [
         {
@@ -126,22 +146,44 @@
       "name": "LoginManager",
       "source_files": "MKCellular/Classes/LoginManager/**",
       "dependencies": {
-        "MKIotCloudManager": []
+        "MKIotCloudManager": [
+
+        ]
       }
     },
     {
       "name": "Functions",
       "dependencies": {
-        "MKCellular/SDK": [],
-        "MKCellular/DatabaseManager": [],
-        "MKCellular/CTMediator": [],
-        "MKCellular/ConnectModule": [],
-        "MKCellular/Expand": [],
-        "MKCellular/LoginManager": [],
-        "MKBaseModuleLibrary": [],
-        "MKCustomUIModule": [],
-        "HHTransition": [],
-        "MLInputDodger": [],
+        "MKCellular/SDK": [
+
+        ],
+        "MKCellular/DatabaseManager": [
+
+        ],
+        "MKCellular/CTMediator": [
+
+        ],
+        "MKCellular/ConnectModule": [
+
+        ],
+        "MKCellular/Expand": [
+
+        ],
+        "MKCellular/LoginManager": [
+
+        ],
+        "MKBaseModuleLibrary": [
+
+        ],
+        "MKCustomUIModule": [
+
+        ],
+        "HHTransition": [
+
+        ],
+        "MLInputDodger": [
+
+        ],
         "iOSDFULibrary": [
           "4.13.0"
         ]
@@ -163,10 +205,18 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/AlarmFunctionPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/AlarmFunctionPage/Model": [],
-                "MKCellular/Functions/AlarmFunctionPage/View": [],
-                "MKCellular/Functions/AlertAlarmSettingsPage/Controller": [],
-                "MKCellular/Functions/SosAlarmSettingsPage/Controller": []
+                "MKCellular/Functions/AlarmFunctionPage/Model": [
+
+                ],
+                "MKCellular/Functions/AlarmFunctionPage/View": [
+
+                ],
+                "MKCellular/Functions/AlertAlarmSettingsPage/Controller": [
+
+                ],
+                "MKCellular/Functions/SosAlarmSettingsPage/Controller": [
+
+                ]
               }
             },
             {
@@ -186,7 +236,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/AlertAlarmSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/AlarmFunctionPage/Model": []
+                "MKCellular/Functions/AlarmFunctionPage/Model": [
+
+                ]
               }
             },
             {
@@ -202,10 +254,18 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/AuxiliaryPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/DownlinkPage/Controller": [],
-                "MKCellular/Functions/ManDownPage/Controller": [],
-                "MKCellular/Functions/AlarmFunctionPage/Controller": [],
-                "MKCellular/Functions/AxisDataReport/Controller": []
+                "MKCellular/Functions/DownlinkPage/Controller": [
+
+                ],
+                "MKCellular/Functions/ManDownPage/Controller": [
+
+                ],
+                "MKCellular/Functions/AlarmFunctionPage/Controller": [
+
+                ],
+                "MKCellular/Functions/AxisDataReport/Controller": [
+
+                ]
               }
             }
           ]
@@ -217,7 +277,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/AxisDataReport/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/AxisDataReport/Model": []
+                "MKCellular/Functions/AxisDataReport/Model": [
+
+                ]
               }
             },
             {
@@ -233,7 +295,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/AxisSettingPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/AxisSettingPage/Model": []
+                "MKCellular/Functions/AxisSettingPage/Model": [
+
+                ]
               }
             },
             {
@@ -249,9 +313,15 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/BleFixPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/BleFixPage/Model": [],
-                "MKCellular/Functions/BleFixPage/View": [],
-                "MKCellular/Functions/FilterPages": []
+                "MKCellular/Functions/BleFixPage/Model": [
+
+                ],
+                "MKCellular/Functions/BleFixPage/View": [
+
+                ],
+                "MKCellular/Functions/FilterPages": [
+
+                ]
               }
             },
             {
@@ -271,8 +341,12 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/BleSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/BleSettingsPage/Model": [],
-                "MKCellular/Functions/BleSettingsPage/View": []
+                "MKCellular/Functions/BleSettingsPage/Model": [
+
+                ],
+                "MKCellular/Functions/BleSettingsPage/View": [
+
+                ]
               }
             },
             {
@@ -292,7 +366,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/DebuggerPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/DebuggerPage/View": []
+                "MKCellular/Functions/DebuggerPage/View": [
+
+                ]
               }
             },
             {
@@ -308,10 +384,18 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/DeviceInfoPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/DeviceInfoPage/Model": [],
-                "MKCellular/Functions/UpdatePage/Controller": [],
-                "MKCellular/Functions/SelftestPage/Controller": [],
-                "MKCellular/Functions/DebuggerPage/Controller": []
+                "MKCellular/Functions/DeviceInfoPage/Model": [
+
+                ],
+                "MKCellular/Functions/UpdatePage/Controller": [
+
+                ],
+                "MKCellular/Functions/SelftestPage/Controller": [
+
+                ],
+                "MKCellular/Functions/DebuggerPage/Controller": [
+
+                ]
               }
             },
             {
@@ -327,10 +411,18 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/DeviceModePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/StandbyModePage/Controller": [],
-                "MKCellular/Functions/TimingModePage/Controller": [],
-                "MKCellular/Functions/PeriodicModePage/Controller": [],
-                "MKCellular/Functions/MotionModePage/Controller": []
+                "MKCellular/Functions/StandbyModePage/Controller": [
+
+                ],
+                "MKCellular/Functions/TimingModePage/Controller": [
+
+                ],
+                "MKCellular/Functions/PeriodicModePage/Controller": [
+
+                ],
+                "MKCellular/Functions/MotionModePage/Controller": [
+
+                ]
               }
             }
           ]
@@ -342,12 +434,24 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/DeviceSettingPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/DeviceSettingPage/Model": [],
-                "MKCellular/Functions/SynDataPage/Controller": [],
-                "MKCellular/Functions/OnOffSettingsPage/Controller": [],
-                "MKCellular/Functions/IndicatorSettingsPage/Controller": [],
-                "MKCellular/Functions/NtpSettingPage/Controller": [],
-                "MKCellular/Functions/DeviceInfoPage/Controller": []
+                "MKCellular/Functions/DeviceSettingPage/Model": [
+
+                ],
+                "MKCellular/Functions/SynDataPage/Controller": [
+
+                ],
+                "MKCellular/Functions/OnOffSettingsPage/Controller": [
+
+                ],
+                "MKCellular/Functions/IndicatorSettingsPage/Controller": [
+
+                ],
+                "MKCellular/Functions/NtpSettingPage/Controller": [
+
+                ],
+                "MKCellular/Functions/DeviceInfoPage/Controller": [
+
+                ]
               }
             },
             {
@@ -375,7 +479,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByAdvNamePage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByAdvNamePage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByAdvNamePage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -391,8 +497,12 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByBeaconPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Header": [],
-                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Header": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -403,7 +513,9 @@
                   "name": "Model",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByBeaconPage/Model/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Header": []
+                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Header": [
+
+                    ]
                   }
                 }
               ]
@@ -415,7 +527,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByBXPButtonPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -431,7 +545,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByBXPTagPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByBXPTagPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByBXPTagPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -447,7 +563,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByMacPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByMacPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByMacPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -463,7 +581,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByOtherPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByOtherPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByOtherPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -479,7 +599,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByPirPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByPirPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByPirPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -495,15 +617,33 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByRawDataPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByRawDataPage/Model": [],
-                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByUIDPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByURLPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByTLMPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByBXPTagPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByPirPage/Controller": [],
-                    "MKCellular/Functions/FilterPages/FilterByOtherPage/Controller": []
+                    "MKCellular/Functions/FilterPages/FilterByRawDataPage/Model": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByBeaconPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByUIDPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByURLPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByTLMPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByBXPButtonPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByBXPTagPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByPirPage/Controller": [
+
+                    ],
+                    "MKCellular/Functions/FilterPages/FilterByOtherPage/Controller": [
+
+                    ]
                   }
                 },
                 {
@@ -519,7 +659,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByTLMPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByTLMPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByTLMPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -535,7 +677,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByUIDPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByUIDPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByUIDPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -551,7 +695,9 @@
                   "name": "Controller",
                   "source_files": "MKCellular/Classes/Functions/FilterPages/FilterByURLPage/Controller/**",
                   "dependencies": {
-                    "MKCellular/Functions/FilterPages/FilterByURLPage/Model": []
+                    "MKCellular/Functions/FilterPages/FilterByURLPage/Model": [
+
+                    ]
                   }
                 },
                 {
@@ -569,11 +715,21 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/GeneralPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/GeneralPage/Model": [],
-                "MKCellular/Functions/DeviceModePage/Controller": [],
-                "MKCellular/Functions/AuxiliaryPage/Controller": [],
-                "MKCellular/Functions/BleSettingsPage/Controller": [],
-                "MKCellular/Functions/AxisSettingPage/Controller": []
+                "MKCellular/Functions/GeneralPage/Model": [
+
+                ],
+                "MKCellular/Functions/DeviceModePage/Controller": [
+
+                ],
+                "MKCellular/Functions/AuxiliaryPage/Controller": [
+
+                ],
+                "MKCellular/Functions/BleSettingsPage/Controller": [
+
+                ],
+                "MKCellular/Functions/AxisSettingPage/Controller": [
+
+                ]
               }
             },
             {
@@ -589,7 +745,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/IndicatorSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/IndicatorSettingsPage/Model": []
+                "MKCellular/Functions/IndicatorSettingsPage/Model": [
+
+                ]
               }
             },
             {
@@ -605,7 +763,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/LCGpsFixPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/LCGpsFixPage/Model": []
+                "MKCellular/Functions/LCGpsFixPage/Model": [
+
+                ]
               }
             },
             {
@@ -621,7 +781,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/ManDownPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/ManDownPage/Model": []
+                "MKCellular/Functions/ManDownPage/Model": [
+
+                ]
               }
             },
             {
@@ -637,7 +799,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/MotionModePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/MotionModePage/Model": []
+                "MKCellular/Functions/MotionModePage/Model": [
+
+                ]
               }
             },
             {
@@ -653,9 +817,15 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/NetworkPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/NetworkPage/Model": [],
-                "MKCellular/Functions/NetworkSettingsPage/Controller": [],
-                "MKCellular/Functions/SyncDevicePage/Controller": []
+                "MKCellular/Functions/NetworkPage/Model": [
+
+                ],
+                "MKCellular/Functions/NetworkSettingsPage/Controller": [
+
+                ],
+                "MKCellular/Functions/SyncDevicePage/Controller": [
+
+                ]
               }
             },
             {
@@ -671,7 +841,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/NtpSettingPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/NtpSettingPage/Model": []
+                "MKCellular/Functions/NtpSettingPage/Model": [
+
+                ]
               }
             },
             {
@@ -687,7 +859,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/NetworkSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/NetworkSettingsPage/Model": []
+                "MKCellular/Functions/NetworkSettingsPage/Model": [
+
+                ]
               }
             },
             {
@@ -707,7 +881,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/OnOffSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/OnOffSettingsPage/Model": []
+                "MKCellular/Functions/OnOffSettingsPage/Model": [
+
+                ]
               }
             },
             {
@@ -723,7 +899,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/PeriodicModePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/PeriodicModePage/Model": []
+                "MKCellular/Functions/PeriodicModePage/Model": [
+
+                ]
               }
             },
             {
@@ -739,9 +917,15 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/PositionPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/WifiFixPage/Controller": [],
-                "MKCellular/Functions/BleFixPage/Controller": [],
-                "MKCellular/Functions/LCGpsFixPage/Controller": []
+                "MKCellular/Functions/WifiFixPage/Controller": [
+
+                ],
+                "MKCellular/Functions/BleFixPage/Controller": [
+
+                ],
+                "MKCellular/Functions/LCGpsFixPage/Controller": [
+
+                ]
               }
             }
           ]
@@ -753,9 +937,15 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/ScanPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/ScanPage/Model": [],
-                "MKCellular/Functions/ScanPage/View": [],
-                "MKCellular/Functions/TabBarPage/Controller": []
+                "MKCellular/Functions/ScanPage/Model": [
+
+                ],
+                "MKCellular/Functions/ScanPage/View": [
+
+                ],
+                "MKCellular/Functions/TabBarPage/Controller": [
+
+                ]
               }
             },
             {
@@ -766,7 +956,9 @@
               "name": "View",
               "source_files": "MKCellular/Classes/Functions/ScanPage/View/**",
               "dependencies": {
-                "MKCellular/Functions/ScanPage/Model": []
+                "MKCellular/Functions/ScanPage/Model": [
+
+                ]
               }
             }
           ]
@@ -778,8 +970,12 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/SelftestPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/SelftestPage/View": [],
-                "MKCellular/Functions/SelftestPage/Model": []
+                "MKCellular/Functions/SelftestPage/View": [
+
+                ],
+                "MKCellular/Functions/SelftestPage/Model": [
+
+                ]
               }
             },
             {
@@ -799,7 +995,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/SosAlarmSettingsPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/SosAlarmSettingsPage/Model": []
+                "MKCellular/Functions/SosAlarmSettingsPage/Model": [
+
+                ]
               }
             },
             {
@@ -815,7 +1013,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/StandbyModePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/StandbyModePage/Model": []
+                "MKCellular/Functions/StandbyModePage/Model": [
+
+                ]
               }
             },
             {
@@ -831,8 +1031,12 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/SyncDevicePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/SyncDevicePage/Model": [],
-                "MKCellular/Functions/SyncDevicePage/View": []
+                "MKCellular/Functions/SyncDevicePage/Model": [
+
+                ],
+                "MKCellular/Functions/SyncDevicePage/View": [
+
+                ]
               }
             },
             {
@@ -852,7 +1056,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/SynDataPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/SynDataPage/View": []
+                "MKCellular/Functions/SynDataPage/View": [
+
+                ]
               }
             },
             {
@@ -868,10 +1074,18 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/TabBarPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/NetworkPage/Controller": [],
-                "MKCellular/Functions/PositionPage/Controller": [],
-                "MKCellular/Functions/GeneralPage/Controller": [],
-                "MKCellular/Functions/DeviceSettingPage/Controller": []
+                "MKCellular/Functions/NetworkPage/Controller": [
+
+                ],
+                "MKCellular/Functions/PositionPage/Controller": [
+
+                ],
+                "MKCellular/Functions/GeneralPage/Controller": [
+
+                ],
+                "MKCellular/Functions/DeviceSettingPage/Controller": [
+
+                ]
               }
             }
           ]
@@ -883,8 +1097,12 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/TimingModePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/TimingModePage/Model": [],
-                "MKCellular/Functions/TimingModePage/View": []
+                "MKCellular/Functions/TimingModePage/Model": [
+
+                ],
+                "MKCellular/Functions/TimingModePage/View": [
+
+                ]
               }
             },
             {
@@ -904,7 +1122,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/UpdatePage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/UpdatePage/Model": []
+                "MKCellular/Functions/UpdatePage/Model": [
+
+                ]
               }
             },
             {
@@ -920,7 +1140,9 @@
               "name": "Controller",
               "source_files": "MKCellular/Classes/Functions/WifiFixPage/Controller/**",
               "dependencies": {
-                "MKCellular/Functions/WifiFixPage/Model": []
+                "MKCellular/Functions/WifiFixPage/Model": [
+
+                ]
               }
             },
             {
