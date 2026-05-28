@@ -139,6 +139,7 @@
 #import "MKABSDKDataAdopter.h"
 #import "MKABSDKNormalDefines.h"
 #import "MKABTaskAdopter.h"
+#import "Target_LoRaWANAB_Module.h"
 
 FOUNDATION_EXPORT double MKCellularVersionNumber;
 FOUNDATION_EXPORT const unsigned char MKCellularVersionString[];

@@ -93,7 +93,14 @@ PODS:
     - SSZipArchive (~> 2.4.0)
     - Toast (~> 4.1)
   - MKCellular (0.0.1):
+    - MKCellular/ConnectModule (= 0.0.1)
+    - MKCellular/CTMediator (= 0.0.1)
+    - MKCellular/DatabaseManager (= 0.0.1)
+    - MKCellular/Expand (= 0.0.1)
     - MKCellular/Functions (= 0.0.1)
+    - MKCellular/LoginManager (= 0.0.1)
+    - MKCellular/SDK (= 0.0.1)
+    - MKCellular/Target (= 0.0.1)
   - MKCellular/ConnectModule (0.0.1):
     - MKBaseModuleLibrary
     - MKCellular/SDK
@@ -119,10 +126,11 @@ PODS:
     - MKCustomUIModule
     - MLInputDodger
   - MKCellular/LoginManager (0.0.1):
-    - MKBaseModuleLibrary
     - MKIotCloudManager
   - MKCellular/SDK (0.0.1):
     - MKBaseBleModule
+  - MKCellular/Target (0.0.1):
+    - MKCellular/Functions
   - MKCustomUIModule (2.1.10):
     - CircleProgressBar (~> 0.2)
     - Masonry (~> 1.1.0)
@@ -545,7 +553,7 @@ SPEC CHECKSUMS:
   MJRefresh: ff9e531227924c84ce459338414550a05d2aea78
   MKBaseBleModule: 15aa067c4e408a473e025b1a768ebce00a7e5949
   MKBaseModuleLibrary: b5196f9bf0ddfe4beee6395183c3f616cd996ffd
-  MKCellular: 515b2519b9ed68d0b878ad5665fd1ff41ce68b72
+  MKCellular: f0d0852c51549b1a65df39d5a36d585bae92332e
   MKCustomUIModule: 6304b13cf253c678c46bb6e1ec3bd2c3bb0f0a37
   MKIotCloudManager: 241bd4bb7fae48e6b031c69a40c26637aabe67be
   MLInputDodger: 79a0e420a80d0d3bba122bf2639603cc76609ba8
