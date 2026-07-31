@@ -202,7 +202,7 @@
 
 static CGFloat const buttonHeight = 30.f;
 static CGFloat const settingViewHeight = 130.f;
-static CGFloat const defaultScrollViewHeight = 450.f;
+static CGFloat const defaultScrollViewHeight = 500.f;
 
 @interface MKABServerConfigDeviceFooterView ()<UIScrollViewDelegate,
 MKMQTTGeneralParamsViewDelegate,
