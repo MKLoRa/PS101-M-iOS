@@ -68,7 +68,7 @@ TODO: Add long description of the pod here.
     ss.dependency 'MKCustomUIModule'
     ss.dependency 'HHTransition'
     ss.dependency 'MLInputDodger'
-    ss.dependency 'iOSDFULibrary', '4.13.0'
+    ss.dependency 'NordicDFU'
   end
   
   # 注意：不写 default_subspecs，让调用者自己选择
