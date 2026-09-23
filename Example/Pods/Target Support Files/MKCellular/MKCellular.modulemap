@@ -1,0 +1,6 @@
+framework module MKCellular {
+  umbrella header "MKCellular-umbrella.h"
+
+  export *
+  module * { export * }
+}

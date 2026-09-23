@@ -1,0 +1,142 @@
+{
+  "name": "MKCellular",
+  "version": "0.0.1",
+  "summary": "A short description of MKCellular.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/lovexiaoxia/MKCellular",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "lovexiaoxia": "aadyx2007@163.com"
+  },
+  "source": {
+    "git": "https://github.com/lovexiaoxia/MKCellular.git",
+    "tag": "0.0.1"
+  },
+  "platforms": {
+    "ios": "18.0"
+  },
+  "resource_bundles": {
+    "MKCellular": [
+      "MKCellular/Assets/*.png"
+    ]
+  },
+  "subspecs": [
+    {
+      "name": "CTMediator",
+      "source_files": "MKCellular/Classes/CTMediator/**/*.{h,m}",
+      "dependencies": {
+        "MKBaseModuleLibrary": [
+
+        ],
+        "CTMediator": [
+
+        ]
+      }
+    },
+    {
+      "name": "DatabaseManager",
+      "source_files": "MKCellular/Classes/DatabaseManager/**/*.{h,m}",
+      "dependencies": {
+        "MKBaseModuleLibrary": [
+
+        ],
+        "FMDB": [
+
+        ]
+      }
+    },
+    {
+      "name": "SDK",
+      "source_files": "MKCellular/Classes/SDK/**/*.{h,m}",
+      "dependencies": {
+        "MKBaseBleModule": [
+
+        ]
+      }
+    },
+    {
+      "name": "Target",
+      "source_files": "MKCellular/Classes/Target/**/*.{h,m}",
+      "dependencies": {
+        "MKCellular/Functions": [
+
+        ]
+      }
+    },
+    {
+      "name": "ConnectModule",
+      "source_files": "MKCellular/Classes/ConnectModule/**/*.{h,m}",
+      "dependencies": {
+        "MKCellular/SDK": [
+
+        ],
+        "MKBaseModuleLibrary": [
+
+        ]
+      }
+    },
+    {
+      "name": "Expand",
+      "source_files": "MKCellular/Classes/Expand/**/*.{h,m}",
+      "dependencies": {
+        "MKBaseModuleLibrary": [
+
+        ],
+        "MKCustomUIModule": [
+
+        ]
+      }
+    },
+    {
+      "name": "LoginManager",
+      "source_files": "MKCellular/Classes/LoginManager/**/*.{h,m}",
+      "dependencies": {
+        "MKIotCloudManager": [
+
+        ]
+      }
+    },
+    {
+      "name": "Functions",
+      "source_files": "MKCellular/Classes/Functions/**/*.{h,m}",
+      "dependencies": {
+        "MKCellular/SDK": [
+
+        ],
+        "MKCellular/DatabaseManager": [
+
+        ],
+        "MKCellular/CTMediator": [
+
+        ],
+        "MKCellular/ConnectModule": [
+
+        ],
+        "MKCellular/Expand": [
+
+        ],
+        "MKCellular/LoginManager": [
+
+        ],
+        "MKBaseModuleLibrary": [
+
+        ],
+        "MKCustomUIModule": [
+
+        ],
+        "HHTransition": [
+
+        ],
+        "MLInputDodger": [
+
+        ],
+        "NordicDFU": [
+          "4.16.0"
+        ]
+      }
+    }
+  ]
+}
