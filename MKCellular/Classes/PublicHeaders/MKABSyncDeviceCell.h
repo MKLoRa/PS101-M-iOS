@@ -1,1 +1,0 @@
-../Functions/SyncDevicePage/View/MKABSyncDeviceCell.h

@@ -1,1 +1,0 @@
-../DatabaseManager/LogDatabase/MKABLogDatabaseManager.h
