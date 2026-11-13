@@ -12,17 +12,156 @@
 
 #import "MKABInterface.h"
 
-@interface MKABFilterByRawDataModel ()
+#import "MKFilterByBeaconController.h"
+#import "MKFilterByUIDController.h"
+#import "MKFilterByURLController.h"
+#import "MKFilterByTLMController.h"
+#import "MKFilterByBXPButtonController.h"
+#import "MKFilterByBXPTagController.h"
+#import "MKFilterByPirController.h"
+#import "MKFilterByOtherController.h"
 
-@property (nonatomic, strong)dispatch_queue_t readQueue;
-
-@property (nonatomic, strong)dispatch_semaphore_t semaphore;
-
-@end
+#import "MKABFilterByBeaconModel.h"
+#import "MKABFilterByBXPButtonModel.h"
+#import "MKABFilterByBXPTagModel.h"
+#import "MKABFilterByOtherModel.h"
+#import "MKABFilterByPirModel.h"
+#import "MKABFilterByTLMModel.h"
+#import "MKABFilterByUIDModel.h"
+#import "MKABFilterByURLModel.h"
 
 @implementation MKABFilterByRawDataModel
 
-- (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
+#pragma mark - MKFilterByRawDataProtocol
+
+- (NSString *)pageTitle {
+    return @"Filter by Raw Data";
+}
+
+/// Cellular 硬件 section2 支持 4 种
+- (NSArray<NSNumber *> *)supportedRawDataTypesForSection2 {
+    return @[@(mk_filterByRawDataType_BXPButton),
+             @(mk_filterByRawDataType_BXPTag),
+             @(mk_filterByRawDataType_PIR),
+             @(mk_filterByRawDataType_Other)];
+}
+
+/// section0（5 种）和 section2（4 种）都走这里
+- (void)pushFilterControllerForRawType:(mk_filterByRawDataType)rawType
+                          navController:(UINavigationController *)navController {
+    switch (rawType) {
+        case mk_filterByRawDataType_iBeacon: {
+            MKFilterByBeaconController *vc = [[MKFilterByBeaconController alloc] init];
+            MKABFilterByBeaconModel *model = [[MKABFilterByBeaconModel alloc] init];
+            model.pageType = mk_filterByBeaconPageType_beacon;
+            model.pageTitle = @"iBeacon Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_EddystoneUID: {
+            MKFilterByUIDController *vc = [[MKFilterByUIDController alloc] init];
+            MKABFilterByUIDModel *model = [[MKABFilterByUIDModel alloc] init];
+            model.pageTitle = @"Eddystone-UID Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_EddystoneURL: {
+            MKFilterByURLController *vc = [[MKFilterByURLController alloc] init];
+            MKABFilterByURLModel *model = [[MKABFilterByURLModel alloc] init];
+            model.pageTitle = @"Eddystone-URL Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_EddystoneTLM: {
+            MKFilterByTLMController *vc = [[MKFilterByTLMController alloc] init];
+            MKABFilterByTLMModel *model = [[MKABFilterByTLMModel alloc] init];
+            model.pageTitle = @"Eddystone-TLM Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_BXPBeacon: {
+            MKFilterByBeaconController *vc = [[MKFilterByBeaconController alloc] init];
+            MKABFilterByBeaconModel *model = [[MKABFilterByBeaconModel alloc] init];
+            model.pageType = mk_filterByBeaconPageType_bxpBeacon;
+            model.pageTitle = @"BXP-iBeacon Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_BXPButton: {
+            MKFilterByBXPButtonController *vc = [[MKFilterByBXPButtonController alloc] init];
+            MKABFilterByBXPButtonModel *model = [[MKABFilterByBXPButtonModel alloc] init];
+            model.pageTitle = @"BXP-Button Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_BXPTag: {
+            MKFilterByBXPTagController *vc = [[MKFilterByBXPTagController alloc] init];
+            MKABFilterByBXPTagModel *model = [[MKABFilterByBXPTagModel alloc] init];
+            model.pageTitle = @"BXP-T&S";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_PIR: {
+            MKFilterByPirController *vc = [[MKFilterByPirController alloc] init];
+            MKABFilterByPirModel *model = [[MKABFilterByPirModel alloc] init];
+            model.pageTitle = @"MK-PIR Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        case mk_filterByRawDataType_Other: {
+            MKFilterByOtherController *vc = [[MKFilterByOtherController alloc] init];
+            MKABFilterByOtherModel *model = [[MKABFilterByOtherModel alloc] init];
+            model.pageTitle = @"Other Type Filter";
+            vc.protocol = model;
+            [navController pushViewController:vc animated:YES];
+            return;
+        }
+        default:
+            break;
+    }
+}
+
+#pragma mark - section1: BXP 三个开关
+
+- (void)configBXPDeviceInfoStatus:(BOOL)isOn
+                         sucBlock:(void (^)(void))sucBlock
+                      failedBlock:(void (^)(NSError *error))failedBlock {
+    [MKABInterface ab_configFilterByBXPDeviceInfoStatus:isOn sucBlock:^{
+        self.bxpDeviceInfo = isOn;
+        if (sucBlock) sucBlock();
+    } failedBlock:failedBlock];
+}
+
+- (void)configBXPAccStatus:(BOOL)isOn
+                  sucBlock:(void (^)(void))sucBlock
+               failedBlock:(void (^)(NSError *error))failedBlock {
+    [MKABInterface ab_configBXPAccFilterStatus:isOn sucBlock:^{
+        self.bxpAcc = isOn;
+        if (sucBlock) sucBlock();
+    } failedBlock:failedBlock];
+}
+
+- (void)configBXPTHStatus:(BOOL)isOn
+                 sucBlock:(void (^)(void))sucBlock
+              failedBlock:(void (^)(NSError *error))failedBlock {
+    [MKABInterface ab_configBXPTHFilterStatus:isOn sucBlock:^{
+        self.bxpTH = isOn;
+        if (sucBlock) sucBlock();
+    } failedBlock:failedBlock];
+}
+
+#pragma mark - 读设备
+
+- (void)readDataWithSucBlock:(void (^)(void))sucBlock
+                 failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
         if (![self readFilterByRawDataStatus]) {
             [self operationFailedBlockWithMsg:@"Read Data Error" block:failedBlock];

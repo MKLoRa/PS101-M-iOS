@@ -13,15 +13,108 @@
 #import "MKABInterface.h"
 #import "MKABInterface+MKABConfig.h"
 
-@interface MKABBleFixDataModel ()
-
-@property (nonatomic, strong)dispatch_queue_t readQueue;
-
-@property (nonatomic, strong)dispatch_semaphore_t semaphore;
-
-@end
+#import "MKFilterByMacController.h"
+#import "MKFilterByAdvNameController.h"
+#import "MKABFilterByMacModel.h"
+#import "MKABFilterByAdvNameModel.h"
+#import "MKABFilterByRawDataController.h"
 
 @implementation MKABBleFixDataModel
+
+- (instancetype)init {
+    self = [super init];
+    if (self) {
+        _pageTitle = @"Bluetooth Fix";
+        _saveIconName = @"ab_slotSaveIcon";
+    }
+    return self;
+}
+
+#pragma mark - MKFilterBleFixProtocol
+
+- (NSArray<NSString *> *)priorityDataList {
+    return @[@"Time Priority", @"RSSI Priority"];
+}
+
+- (NSArray<NSString *> *)phyDataList {
+    return @[@"1M PHY (BLE 4.x)",
+             @"1M PHY (BLE 5)",
+             @"1M PHY(BLE4.x+BLE5)",
+             @"Coded PHY(BLE 5)"];
+}
+
+- (NSArray<NSString *> *)relationshipDataList {
+    return @[@"Null",
+             @"Only MAC",
+             @"Only ADV Name",
+             @"Only Raw Data",
+             @"ADV Name & Raw Data",
+             @"MAC & ADV Name & Raw Data",
+             @"ADV Name | Raw Data"];
+}
+
+- (void)timeoutTextFieldValueChanged:(NSString *)value {
+    self.timeout = value;
+}
+
+- (void)numberOfMACTextFieldValueChanged:(NSString *)value {
+    self.number = value;
+}
+
+- (void)priorityChanged:(NSInteger)dataListIndex {
+    self.priority = dataListIndex;
+}
+
+- (void)phyChanged:(NSInteger)dataListIndex {
+    self.phy = dataListIndex;
+}
+
+- (void)rssiSliderValueChanged:(NSInteger)value {
+    self.rssi = value;
+}
+
+- (void)relationshipChanged:(NSInteger)dataListIndex {
+    self.relationship = dataListIndex;
+}
+
+#pragma mark - section4: push
+
+- (void)pushFilterByMACControllerWithNav:(UINavigationController *)nav {
+    MKFilterByMacController *vc = [[MKFilterByMacController alloc] init];
+    MKABFilterByMacModel *model = [[MKABFilterByMacModel alloc] init];
+    model.pageTitle = @"Filter by MAC";
+    vc.protocol = model;
+    [nav pushViewController:vc animated:YES];
+}
+
+- (void)pushFilterByAdvNameControllerWithNav:(UINavigationController *)nav {
+    MKFilterByAdvNameController *vc = [[MKFilterByAdvNameController alloc] init];
+    MKABFilterByAdvNameModel *model = [[MKABFilterByAdvNameModel alloc] init];
+    model.pageTitle = @"Filter by ADV Name";
+    vc.protocol = model;
+    [nav pushViewController:vc animated:YES];
+}
+
+- (void)pushFilterByRawDataControllerWithNav:(UINavigationController *)nav {
+    MKABFilterByRawDataController *vc = [[MKABFilterByRawDataController alloc] init];
+    [nav pushViewController:vc animated:YES];
+}
+
+#pragma mark - section5: no Report Contents
+
+- (BOOL)hasPayloadContentsSection {
+    return NO;
+}
+
+- (NSString *)payloadContentsTitle {
+    return @"";
+}
+
+- (void)pushPayloadContentsControllerWithNav:(UINavigationController *)nav {
+    // Cellular 不支持 section5
+}
+
+#pragma mark - 核心
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock {
     dispatch_async(self.readQueue, ^{
