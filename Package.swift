@@ -17,6 +17,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/IoTCloudManager.git", from: "0.0.15"),
         .package(url: "https://github.com/nordicsemi/IOS-DFU-Library.git", from: "4.17.0"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.12"),
     ],
     targets: [
         .target(
@@ -36,6 +37,7 @@ let package = Package(
                 .product(name: "FMDB", package: "fmdb"),
                 .product(name: "MKIotCloudManager", package: "iotcloudmanager"),
                 .product(name: "NordicDFU", package: "ios-dfu-library"),
+                "MKFilterPagesModule",
             ],
             path: "MKCellular",
             exclude: ["Classes/SDK"],
