@@ -32,7 +32,7 @@
 
 @implementation MKABFilterByRawDataModel
 
-#pragma mark - MKFilterByRawDataProtocol
+#pragma mark - MKABFilterByRawDataProtocol
 
 - (NSString *)pageTitle {
     return @"Filter by Raw Data";
