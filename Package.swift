@@ -18,6 +18,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/IoTCloudManager.git", from: "0.0.15"),
         .package(url: "https://github.com/nordicsemi/IOS-DFU-Library.git", from: "4.17.0"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.19"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/MKLoRaDeviceModePageModule.git", from: "0.0.11"),
     ],
     targets: [
         .target(
@@ -38,6 +39,7 @@ let package = Package(
                 .product(name: "MKIotCloudManager", package: "iotcloudmanager"),
                 .product(name: "NordicDFU", package: "ios-dfu-library"),
                 "MKFilterPagesModule",
+                "MKLoRaDeviceModePageModule",
             ],
             path: "MKCellular",
             exclude: ["Classes/SDK"],
