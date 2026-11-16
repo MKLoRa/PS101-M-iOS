@@ -30,6 +30,14 @@
 #import "MKABFilterByUIDModel.h"
 #import "MKABFilterByURLModel.h"
 
+@interface MKABFilterByRawDataModel ()
+
+@property (nonatomic, strong) dispatch_queue_t readQueue;
+
+@property (nonatomic, strong) dispatch_semaphore_t semaphore;
+
+@end
+
 @implementation MKABFilterByRawDataModel
 
 #pragma mark - MKABFilterByRawDataProtocol
