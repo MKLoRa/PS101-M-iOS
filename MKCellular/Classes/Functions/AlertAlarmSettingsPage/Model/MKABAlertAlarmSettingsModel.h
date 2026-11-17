@@ -7,11 +7,11 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "MKAlertAlarmSettingsPageProtocol.h"
+#import "MKLoRaAlertAlarmSettingsPageProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABAlertAlarmSettingsModel : NSObject<MKAlertAlarmSettingsPageProtocol>
+@interface MKABAlertAlarmSettingsModel : NSObject<MKLoRaAlertAlarmSettingsPageProtocol>
 
 /// 0:Single Click  1:Double Click  2:Long Press 1s 3:Long Press 2s 4:Long Press 3s
 @property (nonatomic, assign)NSInteger mode;
