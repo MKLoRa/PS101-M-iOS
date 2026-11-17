@@ -6,11 +6,11 @@
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKLoRaAxisSettingController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABAxisSettingController : MKBaseViewController
+@interface MKABAxisSettingController : MKLoRaAxisSettingController
 
 @end
 

@@ -8,9 +8,11 @@
 
 #import <Foundation/Foundation.h>
 
+#import "MKLoRaDeviceInfoPageProtocol.h"
+
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABDeviceInfoModel : NSObject
+@interface MKABDeviceInfoModel : NSObject<MKLoRaDeviceInfoPageProtocol>
 
 /**
  软件版本
@@ -28,7 +30,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy)NSString *hardware;
 
 /**
- 电池电量
+ 电池电压，单位mV
  */
 @property (nonatomic, copy)NSString *voltage;
 
@@ -47,9 +49,9 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property (nonatomic, copy)NSString *manu;
 
-@property (nonatomic, copy)NSString *iccid;
+@property (nonatomic, copy, nullable)NSString *iccid;
 
-@property (nonatomic, copy)NSString *imei;
+@property (nonatomic, copy, nullable)NSString *imei;
 
 - (void)readDataWithSucBlock:(void (^)(void))sucBlock failedBlock:(void (^)(NSError *error))failedBlock;
 

@@ -6,12 +6,13 @@
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKLoRaDebuggerController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABDebuggerController : MKBaseViewController
+@interface MKABDebuggerController : MKLoRaDebuggerController
 
+/// 兼容原有调用方式：设备信息页 push 前赋值，实际数据由 Model 提供给基础库
 @property (nonatomic, copy)NSString *macAddress;
 
 @end
