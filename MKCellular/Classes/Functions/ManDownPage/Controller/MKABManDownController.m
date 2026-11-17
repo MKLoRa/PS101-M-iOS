@@ -22,7 +22,7 @@
 #import "MKTextButtonCell.h"
 #import "MKTableSectionLineHeader.h"
 
-#import "MKABTextButtonCell.h"
+#import "MKLoRaTextButtonCell.h"
 
 #import "MKABManDownDataModel.h"
 
