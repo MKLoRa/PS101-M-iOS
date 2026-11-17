@@ -6,11 +6,11 @@
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKStandbyModeController.h"
+#import "MKLoRaStandbyModeController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABStandbyModeModelController : MKStandbyModeController
+@interface MKABStandbyModeModelController : MKLoRaStandbyModeController
 
 @end
 
