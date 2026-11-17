@@ -6,11 +6,11 @@
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKBaseViewController.h"
+#import "MKDownlinkController.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABDownlinkController : MKBaseViewController
+@interface MKABDownlinkController : MKDownlinkController
 
 @end
 
