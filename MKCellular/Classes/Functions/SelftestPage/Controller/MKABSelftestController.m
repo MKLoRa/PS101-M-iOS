@@ -24,7 +24,7 @@
 
 #import "MKABSelftestModel.h"
 
-#import "MKABDeviceInfoCell.h"
+#import "MKLoRaDeviceInfoCell.h"
 
 #import "MKABSelftestCell.h"
 #import "MKABPCBAStatusCell.h"
