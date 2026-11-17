@@ -8,6 +8,8 @@
 
 #import "MKABAboutModel.h"
 
+#import "MKMacroDefines.h"
+
 @implementation MKABAboutModel
 
 - (instancetype)init {
@@ -16,6 +18,14 @@
         self.firmwareLabel = @"FW Version:V1.0";
     }
     return self;
+}
+
+- (UIImage *)aboutIcon {
+    return LOADICON(@"MKCellular", @"MKABAboutModel", @"ab_aboutIcon.png");
+}
+
+- (UIImage *)bottomIcon {
+    return LOADICON(@"MKCellular", @"MKABAboutModel", @"ab_aboutBottomIcon.png");
 }
 
 @end

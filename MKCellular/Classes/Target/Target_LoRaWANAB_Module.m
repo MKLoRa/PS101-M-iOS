@@ -10,7 +10,9 @@
 
 #import "MKABScanController.h"
 
-#import "MKABAboutController.h"
+#import "MKLoRaAboutController.h"
+
+#import "MKABAboutModel.h"
 
 @implementation Target_LoRaWANAB_Module
 
@@ -21,7 +23,9 @@
 
 /// 关于页面
 - (UIViewController *)Action_LoRaWANAB_Module_AboutController:(NSDictionary *)params {
-    return [[MKABAboutController alloc] init];
+    MKLoRaAboutController *vc = [[MKLoRaAboutController alloc] init];
+    vc.protocol = [[MKABAboutModel alloc] init];
+    return vc;
 }
 
 @end
