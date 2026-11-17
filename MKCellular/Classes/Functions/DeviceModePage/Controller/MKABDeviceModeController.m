@@ -22,10 +22,18 @@
 #import "MKABInterface.h"
 #import "MKABInterface+MKABConfig.h"
 
-#import "MKABStandbyModeModelController.h"
-#import "MKABTimingModeController.h"
-#import "MKABPeriodicModeController.h"
-#import "MKABMotionModeController.h"
+#import "MKLoRaStandbyModeController.h"
+
+#import "MKABStandbyModeModel.h"
+#import "MKLoRaTimingModeController.h"
+
+#import "MKABTimingModeModel.h"
+#import "MKLoRaPeriodicModeController.h"
+
+#import "MKABPeriodicModeModel.h"
+#import "MKLoRaMotionModeController.h"
+
+#import "MKABMotionModeModel.h"
 
 @interface MKABDeviceModeController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -64,25 +72,29 @@ MKTextButtonCellDelegate>
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 1 && indexPath.row == 0) {
         //Standby Mode
-        MKABStandbyModeModelController *vc = [[MKABStandbyModeModelController alloc] init];
+        MKLoRaStandbyModeController *vc = [[MKLoRaStandbyModeController alloc] init];
+        vc.protocol = [[MKABStandbyModeModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 1 && indexPath.row == 1) {
         //Timing Mode
-        MKABTimingModeController *vc = [[MKABTimingModeController alloc] init];
+        MKLoRaTimingModeController *vc = [[MKLoRaTimingModeController alloc] init];
+        vc.protocol = [[MKABTimingModeModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 1 && indexPath.row == 2) {
         //Periodic Mode
-        MKABPeriodicModeController *vc = [[MKABPeriodicModeController alloc] init];
+        MKLoRaPeriodicModeController *vc = [[MKLoRaPeriodicModeController alloc] init];
+        vc.protocol = [[MKABPeriodicModeModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
     if (indexPath.section == 1 && indexPath.row == 3) {
         //Motion Mode
-        MKABMotionModeController *vc = [[MKABMotionModeController alloc] init];
+        MKLoRaMotionModeController *vc = [[MKLoRaMotionModeController alloc] init];
+        vc.protocol = [[MKABMotionModeModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }

@@ -9,6 +9,7 @@
 #import <Foundation/Foundation.h>
 
 #import "MKABSDKNormalDefines.h"
+#import "MKLoRaTimingModePageProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -22,7 +23,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @end
 
-@interface MKABTimingModeModel : NSObject
+@interface MKABTimingModeModel : NSObject<MKLoRaTimingModePageProtocol>
 
 /*
  0:WIFI
@@ -42,6 +43,12 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)configData:(NSArray <MKABTimingModeTimePointModel *>*)pointList
           sucBlock:(void (^)(void))sucBlock
        failedBlock:(void (^)(NSError *error))failedBlock;
+
+
+
+@property (nonatomic, assign)NSInteger maxPointList;
+
+@property (nonatomic, copy)NSArray<NSString *> *strategyDataList;
 
 @end
 

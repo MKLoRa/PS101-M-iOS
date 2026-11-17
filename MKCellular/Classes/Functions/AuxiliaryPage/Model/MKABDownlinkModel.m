@@ -1,23 +1,9 @@
-//
-//  MKABDownlinkController.m
-//  MKCellular_Example
-//
-//  Created by aa on 2023/7/1.
-//  Copyright © 2023 aadyx2007@163.com. All rights reserved.
-//
-
-#import "MKABDownlinkController.h"
+#import "MKABDownlinkModel.h"
 
 #import "MKABInterface.h"
 #import "MKABInterface+MKABConfig.h"
 
-@interface MKABDownlinkPageAdapter : NSObject <MKLoRaDownlinkPageProtocol>
-
-@property (nonatomic, assign) NSInteger positioningStrategy;
-
-@end
-
-@implementation MKABDownlinkPageAdapter
+@implementation MKABDownlinkModel
 
 - (NSArray<NSString *> *)strategyDataList {
     return @[@"WIFI",@"BLE",@"GPS",@"WIFI+GPS",@"BLE+GPS",@"WIFI+BLE",@"WIFI+BLE+GPS"];
@@ -38,17 +24,6 @@
             sucBlock();
         }
     } failedBlock:failedBlock];
-}
-
-@end
-
-@implementation MKABDownlinkController
-
-- (instancetype)init {
-    if (self = [super init]) {
-        self.protocol = [[MKABDownlinkPageAdapter alloc] init];
-    }
-    return self;
 }
 
 @end
