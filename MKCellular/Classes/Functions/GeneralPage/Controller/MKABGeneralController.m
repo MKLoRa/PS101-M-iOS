@@ -27,8 +27,10 @@
 
 #import "MKABDeviceModeController.h"
 #import "MKABAuxiliaryController.h"
-#import "MKABAxisSettingController.h"
+#import "MKLoRaAxisSettingController.h"
 #import "MKABBleSettingsController.h"
+
+#import "MKABAxisSettingDataModel.h"
 
 @interface MKABGeneralController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -119,7 +121,8 @@ mk_textSwitchCellDelegate>
     }
     if (indexPath.section == 2 && indexPath.row == 0) {
         //3-Axis Settings
-        MKABAxisSettingController *vc = [[MKABAxisSettingController alloc] init];
+        MKLoRaAxisSettingController *vc = [[MKLoRaAxisSettingController alloc] init];
+        vc.protocol = [[MKABAxisSettingDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
