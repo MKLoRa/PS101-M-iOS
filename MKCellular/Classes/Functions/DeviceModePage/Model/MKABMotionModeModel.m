@@ -441,4 +441,24 @@
     return _readQueue;
 }
 
+- (NSArray<NSString *> *)posStrategyDataList {
+    return @[@"WIFI",@"BLE",@"GPS",@"WIFI+GPS",@"BLE+GPS",@"WIFI+BLE",@"WIFI+BLE+GPS"];
+}
+
+- (NSArray<NSString *> *)posStrategyInTripDataList {
+    return @[@"WIFI",@"BLE",@"GPS",@"WIFI+GPS",@"BLE+GPS",@"WIFI+BLE",@"WIFI+BLE+GPS"];
+}
+
+- (BOOL)hideFixCountOnStart {
+    return YES;
+}
+
+- (NSString *)tripEndTimeoutPlaceholder {
+    return @"3~180";
+}
+
+- (NSString *)numberOfFixOnEndPlaceholder {
+    return @"1~255";
+}
+
 @end
