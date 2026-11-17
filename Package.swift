@@ -39,7 +39,7 @@ let package = Package(
                 .product(name: "MKIotCloudManager", package: "iotcloudmanager"),
                 .product(name: "NordicDFU", package: "ios-dfu-library"),
                 "MKFilterPagesModule",
-                "MKLoRaCommonModule",
+                .product(name: "MKLoRaCommonModule", package: "LoRaCommonModule"),
             ],
             path: "MKCellular",
             exclude: ["Classes/SDK"],
