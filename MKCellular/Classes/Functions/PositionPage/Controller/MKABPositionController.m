@@ -20,7 +20,8 @@
 #import "MKABConnectModel.h"
 
 #import "MKABWifiFixController.h"
-#import "MKABBleFixController.h"
+#import "MKFilterBleFixController.h"
+#import "MKABBleFixDataModel.h"
 #import "MKABLCGpsFixController.h"
 
 @interface MKABPositionController ()<UITableViewDelegate,
@@ -63,7 +64,8 @@ UITableViewDataSource>
     }
     if (indexPath.section == 0 && indexPath.row == 1) {
         //Bluetooth Fix
-        MKABBleFixController *vc = [[MKABBleFixController alloc] init];
+        MKABBleFixDataModel *model = [[MKABBleFixDataModel alloc] init];
+        MKFilterBleFixController *vc = [[MKFilterBleFixController alloc] initWithProtocol:model];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
