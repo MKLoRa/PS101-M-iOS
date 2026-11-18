@@ -10,7 +10,8 @@
 
 #import "MKABDeviceInfoModel.h"
 
-#import "MKABUpdateController.h"
+#import "MKLoRaUpdateController.h"
+#import "MKABUpdateModel.h"
 #import "MKABSelftestController.h"
 #import "MKLoRaDebuggerController.h"
 #import "MKABDebuggerModel.h"
@@ -36,7 +37,9 @@
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 1 && indexPath.row == 0) {
         //DFU
-        MKABUpdateController *vc = [[MKABUpdateController alloc] init];
+        MKLoRaUpdateController *vc = [[MKLoRaUpdateController alloc] init];
+        MKABUpdateModel *updateModel = [[MKABUpdateModel alloc] init];
+        vc.protocol = updateModel;
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
