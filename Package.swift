@@ -60,7 +60,7 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/AuxiliaryPage/Model"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Controller"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Model"),
-                .headerSearchPath("Classes/Functions/BleFixPage/Model"),
+                .headerSearchPath("Classes/Functions/BleFixPageModel"),
                 .headerSearchPath("Classes/Functions/BleSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/BleSettingsPage/View"),
                 .headerSearchPath("Classes/Functions/DeviceInfoPage/Controller"),
