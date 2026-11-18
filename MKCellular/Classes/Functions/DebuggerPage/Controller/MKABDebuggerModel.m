@@ -68,4 +68,22 @@
     return ([MKABCentralManager shared].connectStatus == mk_ab_centralConnectStatusConnected);
 }
 
+
+#pragma mark - MKLoRaDebuggerPageProtocol optional
+- (NSString *)debuggerModeStartNotificationName {
+    return @"mk_ab_startDebuggerMode";
+}
+
+- (NSString *)debuggerModeStopNotificationName {
+    return @"mk_ab_stopDebuggerMode";
+}
+
+- (NSString *)popToRootViewControllerNotificationName {
+    return @"mk_ab_popToRootViewControllerNotification";
+}
+
+- (NSString *)peripheralConnectStateChangedNotificationName {
+    return mk_ab_peripheralConnectStateChangedNotification;
+}
+
 @end
