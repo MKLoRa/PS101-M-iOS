@@ -51,8 +51,6 @@ let package = Package(
                 .headerSearchPath("Classes/LoginManager"),
                 .headerSearchPath("Classes/SDK"),
                 .headerSearchPath("Classes/Target"),
-                .headerSearchPath("Classes/DatabaseManager/LogDatabase"),
-                .headerSearchPath("Classes/DatabaseManager/SyncDatabase"),
                 .headerSearchPath("Classes/Expand/ExcelManager"),
                 .headerSearchPath("Classes/Expand/ImportServerPage/Controller"),
                 .headerSearchPath("Classes/Functions/AlarmFunctionPage/Controller"),
