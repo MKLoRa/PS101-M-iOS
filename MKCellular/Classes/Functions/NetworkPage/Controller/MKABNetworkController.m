@@ -237,7 +237,7 @@ MKTextFieldCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"Network";
-    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABNetworkController", @"ab_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABNetworkController", @"ab_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     UIView *footView = [self tableFooter];
     [self.view addSubview:footView];
     [footView mas_makeConstraints:^(MASConstraintMaker *make) {
