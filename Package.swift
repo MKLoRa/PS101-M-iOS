@@ -56,8 +56,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/AlarmFunctionPage/View"),
                 .headerSearchPath("Classes/Functions/AlertAlarmSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/AlertAlarmSettingsPage/Model"),
-                .headerSearchPath("Classes/Functions/AuxiliaryPage/Controller"),
-                .headerSearchPath("Classes/Functions/AuxiliaryPage/Model"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Controller"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Model"),
                 .headerSearchPath("Classes/Functions/BleFixPageModel"),
