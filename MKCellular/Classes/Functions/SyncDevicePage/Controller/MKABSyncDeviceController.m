@@ -148,7 +148,7 @@ MKABSyncDeviceCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"PS101";
-    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABSyncDeviceController", @"ab_authorIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABSyncDeviceController", @"ab_authorIcon@2x.png") forState:UIControlStateNormal];
     UIView *footView = [self footerView];
     [self.view addSubview:footView];
     [footView mas_makeConstraints:^(MASConstraintMaker *make) {

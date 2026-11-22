@@ -26,11 +26,17 @@
 #import "MKABGeneralPageModel.h"
 
 #import "MKABDeviceModeController.h"
-#import "MKABAuxiliaryController.h"
+#import "MKLoRaAuxiliaryController.h"
 #import "MKLoRaAxisSettingController.h"
 #import "MKABBleSettingsController.h"
 
 #import "MKABAxisSettingDataModel.h"
+
+#import "MKLoRaDownlinkController.h"
+#import "MKABDownlinkModel.h"
+#import "MKABManDownController.h"
+#import "MKABAlarmFunctionController.h"
+#import "MKABAxisDataReportController.h"
 
 @interface MKABGeneralController ()<UITableViewDelegate,
 UITableViewDataSource,
@@ -115,7 +121,26 @@ mk_textSwitchCellDelegate>
     
     if (indexPath.section == 1 && indexPath.row == 0) {
         //Auxiliary Operation
-        MKABAuxiliaryController *vc = [[MKABAuxiliaryController alloc] init];
+        NSArray *rows = @[
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"Downlink For Position" tapHandler:^(UIViewController *fromViewController) {
+                MKLoRaDownlinkController *vc = [[MKLoRaDownlinkController alloc] init];
+                vc.protocol = [[MKABDownlinkModel alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"ManDown Detection" tapHandler:^(UIViewController *fromViewController) {
+                MKABManDownController *vc = [[MKABManDownController alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"Alarm Function" tapHandler:^(UIViewController *fromViewController) {
+                MKABAlarmFunctionController *vc = [[MKABAlarmFunctionController alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+            [MKLoRaAuxiliaryRowModel rowWithTitle:@"3-Axis Data Report" tapHandler:^(UIViewController *fromViewController) {
+                MKABAxisDataReportController *vc = [[MKABAxisDataReportController alloc] init];
+                [fromViewController.navigationController pushViewController:vc animated:YES];
+            }],
+        ];
+        MKLoRaAuxiliaryController *vc = [[MKLoRaAuxiliaryController alloc] initWithRows:rows];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
@@ -330,7 +355,7 @@ mk_textSwitchCellDelegate>
 #pragma mark - UI
 - (void)loadSubViews {
     self.defaultTitle = @"General Settings";
-    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABGeneralController", @"ab_slotSaveIcon.png") forState:UIControlStateNormal];
+    [self.rightButton setImage:LOADICON(@"MKCellular", @"MKABGeneralController", @"ab_slotSaveIcon@2x.png") forState:UIControlStateNormal];
     [self.view addSubview:self.tableView];
     [self.tableView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.left.mas_equalTo(0);

@@ -17,7 +17,7 @@ let package = Package(
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKCustomUIModule.git", from: "2.1.17"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/IoTCloudManager.git", from: "0.0.15"),
         .package(url: "https://github.com/MOKO-iOS-Base-Library/MKFilterPagesModule.git", from: "0.0.19"),
-        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.0"),
+        .package(url: "https://github.com/MOKO-iOS-Base-Library/LoRaCommonModule.git", from: "0.1.41"),
     ],
     targets: [
         .target(
@@ -56,8 +56,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/AlarmFunctionPage/View"),
                 .headerSearchPath("Classes/Functions/AlertAlarmSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/AlertAlarmSettingsPage/Model"),
-                .headerSearchPath("Classes/Functions/AuxiliaryPage/Controller"),
-                .headerSearchPath("Classes/Functions/AuxiliaryPage/Model"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Controller"),
                 .headerSearchPath("Classes/Functions/AxisDataReport/Model"),
                 .headerSearchPath("Classes/Functions/BleFixPageModel"),
