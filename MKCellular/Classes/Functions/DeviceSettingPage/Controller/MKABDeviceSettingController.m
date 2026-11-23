@@ -27,7 +27,9 @@
 
 #import "MKABDeviceSettingModel.h"
 
-#import "MKABSynDataController.h"
+#import "MKLoRaSynDataController.h"
+#import "MKABSynDataModel.h"
+
 #import "MKABOnOffSettingsController.h"
 #import "MKABIndicatorSettingsController.h"
 #import "MKABNtpSettingController.h"
@@ -130,7 +132,8 @@ mk_textSwitchCellDelegate>
 - (void)tableView:(UITableView *)tableView didSelectRowAtIndexPath:(NSIndexPath *)indexPath {
     if (indexPath.section == 0 && indexPath.row == 0) {
         //Local Data Sync
-        MKABSynDataController *vc = [[MKABSynDataController alloc] init];
+        MKLoRaSynDataController *vc = [[MKLoRaSynDataController alloc] init];
+        vc.protocol = [[MKABSynDataModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }
