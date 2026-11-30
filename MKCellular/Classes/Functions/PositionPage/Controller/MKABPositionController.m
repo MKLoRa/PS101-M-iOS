@@ -22,7 +22,8 @@
 #import "MKABWifiFixController.h"
 #import "MKFilterBleFixController.h"
 #import "MKABBleFixDataModel.h"
-#import "MKABLCGpsFixController.h"
+#import "MKLoRaLCGpsFixController.h"
+#import "MKABLCGpsFixModel.h"
 
 @interface MKABPositionController ()<UITableViewDelegate,
 UITableViewDataSource>
@@ -71,7 +72,8 @@ UITableViewDataSource>
     }
     if (indexPath.section == 0 && indexPath.row == 2) {
         //GPS Fix
-        MKABLCGpsFixController *vc = [[MKABLCGpsFixController alloc] init];
+        MKLoRaLCGpsFixController *vc = [[MKLoRaLCGpsFixController alloc] init];
+        vc.protocol = [[MKABLCGpsFixModel alloc] init];
         [self.navigationController pushViewController:vc animated:YES];
         return;
     }

@@ -71,8 +71,6 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/GeneralPage/Model"),
                 .headerSearchPath("Classes/Functions/IndicatorSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/IndicatorSettingsPage/Model"),
-                .headerSearchPath("Classes/Functions/LCGpsFixPage/Controller"),
-                .headerSearchPath("Classes/Functions/LCGpsFixPage/Model"),
                 .headerSearchPath("Classes/Functions/ManDownPage/Controller"),
                 .headerSearchPath("Classes/Functions/ManDownPage/Model"),
                 .headerSearchPath("Classes/Functions/NetworkPage/Controller"),
