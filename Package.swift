@@ -83,6 +83,7 @@ let package = Package(
                 .headerSearchPath("Classes/Functions/OnOffSettingsPage/Controller"),
                 .headerSearchPath("Classes/Functions/OnOffSettingsPage/Model"),
                 .headerSearchPath("Classes/Functions/PositionPage/Controller"),
+                .headerSearchPath("Classes/Functions/PositionPage/Model"),
                 .headerSearchPath("Classes/Functions/ScanPage/Controller"),
                 .headerSearchPath("Classes/Functions/ScanPage/Model"),
                 .headerSearchPath("Classes/Functions/ScanPage/View"),
