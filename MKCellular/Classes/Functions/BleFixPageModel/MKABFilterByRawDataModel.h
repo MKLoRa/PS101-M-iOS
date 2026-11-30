@@ -1,16 +1,18 @@
 //
-//  MKABFilterByRawDataController.h
+//  MKABFilterByRawDataModel.h
 //  MKCellular_Example
 //
 //  Created by aa on 20236/29.
 //  Copyright © 2023 aadyx2007@163.com. All rights reserved.
 //
 
-#import "MKFilterByRawDataController.h"
+#import <Foundation/Foundation.h>
+
+#import "MKFilterByRawDataProtocol.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface MKABFilterByRawDataController : MKFilterByRawDataController
+@interface MKABFilterByRawDataModel : NSObject<MKFilterByRawDataProtocol>
 
 @end
 
